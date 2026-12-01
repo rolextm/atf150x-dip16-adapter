@@ -1,8 +1,10 @@
-# ATF150x PROM-Adapter (Kurzfassung)
+# ATF150x DIP-16-Adapter – PROM- & Logik-Ersatz (Kurzfassung)
 
 Zwei-Platinen-Adapter, der ein bipolares **DIP-16-PROM** (82S23/82S123/82S126/82S129 …) oder einen kleinen
 16-poligen Logikbaustein durch einen **ATF1502AS/ATF1504AS** ersetzt. Er steckt ohne Drähte im Original-Sockel
 und wird per JTAG programmiert. Gebaut für die Reparatur einer **PDP-11/05 (KD11-B, M7260-Mikrocode)**.
+
+Nicht nur PROMs: im Prinzip lassen sich viele bis fast alle DIP-16-Bausteine (Gatter, Muxe wie 74S158, Decoder, kleine Zustandsautomaten) ersetzen, solange sie ins Makrozellen-/Produktterm-Budget passen. VCC (16) und GND (8) sind fest, der Rest frei belegbar.
 
 Wichtig: **echtes Open-Collector-Verhalten** – jeder Ausgang zieht nur nach Low oder ist hochohmig, er treibt nie High.
 

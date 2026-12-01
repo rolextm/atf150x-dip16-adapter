@@ -1,8 +1,13 @@
-# ATF150x PROM adapter
+# ATF150x DIP-16 adapter – PROM & logic replacement
 
 A small two-board stack that replaces a bipolar **DIP-16 PROM** (82S23, 82S123, 82S126, 82S129 …) or a
 small 16-pin logic IC with an **ATF1502AS / ATF1504AS CPLD**. It plugs into the original socket, needs no
 wires, and is programmed in-circuit-style over JTAG.
+
+> **Not just PROMs:** in principle almost any DIP-16 (or smaller) logic IC – gates, muxes (e.g. 74S158),
+> decoders, small state machines – can be replaced, as long as it fits the macrocell/product-term budget
+> and the pinout of the adapter (see `docs/pinout.md`). Supply pins are fixed (VCC 16, GND 8); everything
+> else is freely assignable. Outputs can be push-pull, tri-state or emulated open collector.
 
 It was built to repair a **PDP-11/05 (KD11-B, M7260 microcode ROMs)**, whose open-collector PROMs are
 dead or unobtainable. The key requirement: the replacement must behave like **real open collector** –
