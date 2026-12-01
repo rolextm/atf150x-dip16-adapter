@@ -19,7 +19,11 @@ every output either sinks LOW or is high impedance, it never drives HIGH.
 ```
 
 * PCB: 2 layers, 16.6 x 25.7 mm per board, EasyEDA project, JLCPCB Gerbers and KiCad 9 sources in `hardware/rev_j/`
-* Chip: `ATF1502AS-10AU44` (32 macrocells) or `ATF1504AS` (64 macrocells), same TQFP-44 footprint and pinout
+* Chip: **ATF1502AS** (32 macrocells) or **ATF1504AS** (64 macrocells), 5 V parts, **TQFP-44 package only**
+  (e.g. `ATF1502AS-10AU44`, `ATF1504AS-10AU44`; `-7`/`-15` speed grades and the industrial `AI44` suffix are the
+  same footprint). Same footprint and pinout for both.
+  The 3.3 V variants (**ATF1502ASV / ATF1504ASV**) are *not* suitable: the sockets supply 5 V and the
+  fitter/JTAG device files in this repo target the 5 V `AS` parts.
 * JTAG: 2x3 pads, 2.54 mm pitch (top row TDI, +5V, TDO / bottom row TMS, GND, TCK)
 
 ## What is in the repo
