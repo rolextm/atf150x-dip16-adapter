@@ -113,12 +113,6 @@ the output sink LOW (enabled), a stored `1` leaves it high impedance. For a 32x8
 * Reading the adapter in a PROM programmer works only because the programmer's pull-ups / sense levels turn
   a high-impedance output into a `1`.
 
-## History: Rev I -> Rev J
-
-Rev I numbered the TQFP-44 clockwise, so the chip was mirrored, and it put a PROM output on an input-only
-pin. No rotation of the chip puts GND and VCC on the right pads at the same time, so Rev J is a full
-re-layout. Rev I is not included.
-
 ## License
 
 [Beerware](LICENSE) – buy me a beer if we meet. DEC microcode images are excluded from this license.
