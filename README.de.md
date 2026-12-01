@@ -1,0 +1,16 @@
+# ATF150x PROM-Adapter (Kurzfassung)
+
+Zwei-Platinen-Adapter, der ein bipolares **DIP-16-PROM** (82S23/82S123/82S126/82S129 …) oder einen kleinen
+16-poligen Logikbaustein durch einen **ATF1502AS/ATF1504AS** ersetzt. Er steckt ohne Drähte im Original-Sockel
+und wird per JTAG programmiert. Gebaut für die Reparatur einer **PDP-11/05 (KD11-B, M7260-Mikrocode)**.
+
+Wichtig: **echtes Open-Collector-Verhalten** – jeder Ausgang zieht nur nach Low oder ist hochohmig, er treibt nie High.
+
+* Hardware: `hardware/rev_j/` (KiCad, Gerber, Pinzuordnung), Pogo-Halter in `hardware/jig/`
+* Werkzeug: `tools/promgen.py` (Image → CUPL → Fit → Verifikation → JED/SVF), `tools/program.sh` (urjtag)
+* Beispiele: `examples/` (23A03A1, 23A05A1, 23A11A1 auf ATF1502; 23A04A2, 23A05A2, 23A10A2 auf ATF1504; 74S158; Selbsttest)
+* Details auf Englisch: [README.md](README.md), [docs/](docs/)
+
+Stolpersteine: `ref_freq=1000000` bei urjtag, Verify-Maske im SVF, TQFP-Pins 37–40 sind reine Eingänge,
+256x4-OC-PROMs brauchen den ATF1504. **Nie zwei Ausgänge verdrahten, nur weil ihre Daten gleich sind** –
+auf der Platine sind es verschiedene Signale.

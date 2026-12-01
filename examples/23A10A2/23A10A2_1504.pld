@@ -1,0 +1,206 @@
+Name     23A10A2_1504;
+PartNo   23A10A2_1504;
+Date     01/01/2026;
+Revision 01;
+Designer X;
+Company  X;
+Assembly PROM_ADAPTER_REVJ;
+Location NONE;
+Device   f1504isptqfp44;
+
+/* 256x4 (82S126 = open collector, 82S129 = tri-state); mode oc; pins per hardware/rev_j/assign.json */
+PIN  8 = A0;   /* PROM pin 5 */
+PIN 10 = A1;   /* PROM pin 6 */
+PIN 12 = A2;   /* PROM pin 7 */
+PIN  5 = A3;   /* PROM pin 4 */
+PIN  2 = A4;   /* PROM pin 3 */
+PIN 44 = A5;   /* PROM pin 2 */
+PIN 42 = A6;   /* PROM pin 1 */
+PIN 33 = A7;   /* PROM pin 15 */
+PIN 27 = D0;   /* PROM pin 12 */
+PIN 25 = D1;   /* PROM pin 11 */
+PIN 23 = D2;   /* PROM pin 10 */
+PIN 21 = D3;   /* PROM pin 9 */
+PIN 30 = nCE1;   /* PROM pin 13 */
+PIN 31 = nCE2;   /* PROM pin 14 */
+
+SELECT = !nCE1 & !nCE2;
+
+/* D0: 34 product terms (output LOW) */
+D0 = 'b'0;
+D0.OE = SELECT & (
+    (A0 & A1 & A2 & A3 & !A5 & A6 & A7) #
+    (A0 & !A1 & !A2 & A3 & A6 & A7) #
+    (A1 & A2 & A3 & !A4 & A5 & !A6 & A7) #
+    (!A0 & !A1 & !A2 & A3 & !A5 & A6 & !A7) #
+    (A0 & !A1 & !A2 & !A3 & !A5 & !A6 & !A7) #
+    (A0 & !A1 & A2 & !A4 & !A5 & !A6) #
+    (!A0 & A1 & A4 & !A5 & !A6 & !A7) #
+    (!A0 & A1 & !A2 & A3 & !A4 & A5 & !A6) #
+    (A0 & A2 & A3 & A4 & A5 & !A6 & !A7) #
+    (!A0 & !A1 & A4 & A5 & !A6 & !A7) #
+    (A1 & A2 & A3 & A4 & !A5 & !A6) #
+    (!A1 & !A2 & !A4 & !A5 & !A6 & !A7) #
+    (!A0 & A1 & A2 & A3 & !A5 & !A6) #
+    (!A1 & !A3 & A4 & A5 & !A6 & !A7) #
+    (A0 & A1 & !A2 & !A4 & A5 & !A7) #
+    (!A0 & !A2 & !A3 & A5 & !A6 & !A7) #
+    (A1 & A2 & !A3 & !A4 & !A6 & !A7) #
+    (!A0 & A2 & !A4 & A5 & !A6 & A7) #
+    (A0 & !A1 & A3 & !A4 & !A5 & !A7) #
+    (!A0 & !A1 & !A2 & A3 & !A6 & A7) #
+    (A0 & A3 & !A4 & A6 & A7) #
+    (!A0 & A2 & A4 & !A5 & !A6) #
+    (!A0 & !A1 & A2 & !A3 & A4 & A5 & A7) #
+    (!A0 & A1 & !A2 & !A3 & A4 & !A5 & A7) #
+    (A0 & !A1 & A3 & A5 & A6 & A7) #
+    (A0 & !A1 & A2 & !A3 & !A4 & !A7) #
+    (!A0 & !A2 & !A3 & !A4 & A5 & A6) #
+    (!A0 & A2 & !A3 & A4 & !A5 & !A7) #
+    (!A0 & A1 & A3 & A4 & A6 & !A7) #
+    (!A0 & A1 & A2 & !A3 & !A5 & !A7) #
+    (A0 & !A1 & !A2 & !A3 & !A4 & !A6 & A7) #
+    (A0 & A1 & !A2 & A3 & A4 & A5 & A7) #
+    (!A0 & !A1 & A3 & A4 & !A5 & A7) #
+    (A1 & !A2 & A3 & !A4 & !A5 & A7)
+);
+
+/* D1: 40 product terms (output LOW) */
+D1 = 'b'0;
+D1.OE = SELECT & (
+    (!A0 & !A1 & A3 & !A4 & !A5 & !A6 & A7) #
+    (A0 & A2 & !A3 & A5 & A6 & !A7) #
+    (A0 & !A1 & !A3 & !A4 & A5 & A6 & !A7) #
+    (!A0 & A1 & A2 & !A4 & !A6 & A7) #
+    (A1 & !A2 & A3 & A5 & A6 & A7) #
+    (!A0 & A1 & !A2 & !A3 & A4 & !A6 & !A7) #
+    (A0 & !A1 & A3 & A4 & A5 & !A6 & !A7) #
+    (!A1 & !A3 & !A4 & A5 & !A6 & A7) #
+    (A0 & !A1 & !A2 & !A4 & A5 & !A6) #
+    (!A0 & A1 & !A2 & A3 & A4 & A5 & A6) #
+    (!A0 & A1 & A2 & A4 & A6 & !A7) #
+    (A1 & A2 & !A3 & !A4 & !A6 & A7) #
+    (A1 & !A2 & A3 & !A4 & A6 & A7) #
+    (!A0 & !A1 & !A2 & !A3 & !A4 & !A5 & A6 & !A7) #
+    (A0 & !A1 & A3 & A4 & !A5 & A6 & !A7) #
+    (!A0 & !A2 & !A3 & A4 & !A5 & !A6) #
+    (A0 & !A1 & A2 & !A3 & A4 & !A5) #
+    (!A0 & A1 & !A2 & !A3 & A5 & A6 & !A7) #
+    (!A0 & !A1 & !A2 & A4 & !A5 & A6 & A7) #
+    (!A1 & A2 & !A3 & !A4 & A5 & A6 & !A7) #
+    (!A0 & !A1 & A2 & !A3 & !A4 & !A5 & !A6 & !A7) #
+    (!A0 & A1 & A4 & !A5 & !A6 & !A7) #
+    (A0 & A2 & !A4 & A5 & A6 & !A7) #
+    (A0 & !A1 & !A2 & !A3 & !A6 & A7) #
+    (!A0 & !A2 & A3 & !A4 & A5 & A7) #
+    (A0 & !A1 & A2 & A3 & !A4 & !A5 & !A6 & !A7) #
+    (!A0 & A1 & !A2 & A3 & !A4 & A5 & !A6) #
+    (A0 & A1 & A2 & A4 & A5 & !A7) #
+    (A0 & A1 & A2 & !A4 & !A5 & A7) #
+    (!A0 & A1 & A2 & !A3 & A4 & !A5 & A6) #
+    (!A0 & A1 & A2 & !A3 & !A4 & A5 & !A6) #
+    (A0 & !A1 & A4 & !A5 & !A6 & A7) #
+    (!A0 & A2 & A3 & !A4 & !A5 & A7) #
+    (!A0 & A1 & A2 & A3 & !A5 & !A6) #
+    (A0 & A1 & A2 & !A3 & A4 & A5 & A6) #
+    (A0 & A1 & A3 & !A4 & !A5 & A7) #
+    (!A0 & !A2 & A3 & A5 & !A6 & A7) #
+    (A0 & A1 & A2 & A3 & !A5 & A6 & A7) #
+    (A0 & !A1 & A3 & A4 & A5 & A6 & A7) #
+    (A0 & !A1 & !A4 & A5 & !A6 & A7)
+);
+
+/* D2: 45 product terms (output LOW) */
+D2 = 'b'0;
+D2.OE = SELECT & (
+    (!A0 & !A1 & !A3 & A4 & A5 & !A6 & !A7) #
+    (!A1 & A2 & A3 & !A5 & !A6) #
+    (A0 & !A2 & !A4 & !A5 & !A6 & A7) #
+    (!A1 & A2 & A3 & A5 & A6 & A7) #
+    (A0 & !A1 & !A3 & !A4 & A5 & !A6 & A7) #
+    (A0 & !A1 & !A2 & !A4 & !A5 & A7) #
+    (!A0 & !A1 & !A2 & !A3 & A5 & !A6 & !A7) #
+    (!A1 & A2 & A4 & !A5 & A6 & !A7) #
+    (A0 & !A1 & A2 & !A3 & A5 & !A6 & !A7) #
+    (A0 & A2 & !A3 & !A4 & A5 & A6 & !A7) #
+    (A0 & A1 & !A2 & A3 & A5 & !A6 & A7) #
+    (!A0 & !A2 & A3 & !A4 & !A5 & A6 & A7) #
+    (!A0 & !A1 & A2 & A3 & A4 & A7) #
+    (A0 & A1 & A3 & A4 & A5 & A6 & !A7) #
+    (A0 & A1 & !A2 & !A3 & A4 & A6 & !A7) #
+    (A0 & !A1 & !A3 & A4 & !A5 & !A6 & !A7) #
+    (A0 & A1 & !A2 & A5 & A6 & !A7) #
+    (A1 & A2 & !A3 & !A4 & !A6 & A7) #
+    (A1 & A2 & A3 & !A4 & !A5 & A6 & A7) #
+    (!A1 & A2 & !A3 & !A4 & A5 & A6 & !A7) #
+    (!A0 & A1 & A2 & A4 & !A5 & !A7) #
+    (A0 & !A1 & A2 & !A3 & A4 & A6 & A7) #
+    (A0 & A1 & !A3 & !A4 & !A5 & A7) #
+    (A0 & A1 & A2 & !A4 & A6 & A7) #
+    (!A0 & !A1 & A2 & A4 & A6 & !A7) #
+    (A0 & A1 & !A2 & !A3 & !A5 & !A6) #
+    (A0 & !A1 & A3 & !A4 & !A5 & !A6) #
+    (!A0 & !A1 & !A2 & !A3 & A4 & !A5 & A6 & A7) #
+    (!A0 & A1 & !A3 & !A4 & A5 & A6 & A7) #
+    (!A0 & A1 & A3 & A4 & !A5 & A6 & !A7) #
+    (A1 & !A2 & !A3 & A4 & A5 & !A6 & A7) #
+    (A0 & !A1 & A3 & A5 & A6 & A7) #
+    (A1 & !A2 & !A4 & A5 & !A6 & !A7) #
+    (!A0 & A1 & A3 & A4 & !A5 & !A6 & A7) #
+    (!A0 & A1 & A2 & A3 & A5 & A6 & !A7) #
+    (!A0 & !A1 & A3 & !A5 & !A6 & !A7) #
+    (A0 & !A1 & !A2 & !A3 & !A4 & !A5) #
+    (A0 & A1 & !A2 & A4 & !A5 & !A6 & !A7) #
+    (!A0 & !A1 & A2 & A4 & !A6 & A7) #
+    (A2 & !A4 & A5 & !A6 & A7) #
+    (A0 & A2 & A4 & A5 & !A6 & !A7) #
+    (!A0 & A2 & !A4 & !A5 & !A6 & !A7) #
+    (A0 & !A1 & A2 & A3 & !A5 & !A7) #
+    (A2 & A3 & A4 & !A5 & !A6 & A7) #
+    (A2 & A3 & !A4 & !A5 & !A6 & !A7)
+);
+
+/* D3: 40 product terms (output LOW) */
+D3 = 'b'0;
+D3.OE = SELECT & (
+    (A0 & !A1 & !A2 & !A4 & !A5 & A6 & A7) #
+    (A1 & !A3 & A4 & A5 & A6 & !A7) #
+    (!A0 & A1 & A2 & A3 & A5 & !A6 & A7) #
+    (!A0 & A2 & !A3 & !A4 & !A5 & !A6 & !A7) #
+    (A0 & !A1 & !A3 & !A4 & !A5 & A6 & !A7) #
+    (A0 & !A1 & !A2 & A3 & !A4 & A5 & !A7) #
+    (A0 & A1 & A2 & !A3 & A4 & !A5 & !A7) #
+    (!A1 & A2 & A3 & A4 & !A6 & !A7) #
+    (!A0 & A1 & A2 & A3 & A4 & A6 & !A7) #
+    (!A0 & A1 & A3 & !A4 & A5 & !A6 & A7) #
+    (A1 & A2 & A3 & !A5 & !A6 & !A7) #
+    (A0 & !A1 & A3 & A4 & !A5 & !A6) #
+    (A0 & !A1 & A2 & !A4 & A6 & !A7) #
+    (A0 & !A1 & A2 & A4 & !A5 & !A6 & A7) #
+    (!A1 & A2 & A3 & !A4 & A5 & !A6 & A7) #
+    (!A1 & A2 & A3 & !A4 & !A5 & A6 & A7) #
+    (A0 & !A2 & A3 & !A4 & !A6 & A7) #
+    (A1 & A2 & !A3 & !A5 & !A6 & A7) #
+    (A0 & A1 & A2 & A3 & !A4 & !A5 & !A6) #
+    (!A0 & A3 & A4 & !A5 & !A6 & A7) #
+    (A1 & A3 & A4 & !A5 & !A6 & !A7) #
+    (!A0 & A1 & !A2 & !A3 & !A4 & A5 & A6 & A7) #
+    (!A0 & !A1 & !A2 & !A3 & !A4 & !A6 & A7) #
+    (A0 & !A1 & !A2 & A4 & A5 & A6 & A7) #
+    (A0 & A1 & A2 & !A3 & !A4 & A5 & A6 & A7) #
+    (!A0 & A1 & !A2 & !A3 & A4 & A5 & !A6) #
+    (!A0 & !A2 & !A3 & A4 & A5 & A6 & !A7) #
+    (!A1 & A2 & !A3 & !A4 & A5 & A6 & !A7) #
+    (A0 & !A2 & !A3 & !A4 & !A5 & A6 & A7) #
+    (!A0 & !A1 & !A2 & A3 & !A4 & A5 & A6 & A7) #
+    (!A0 & A1 & A2 & !A3 & !A4 & !A5 & !A7) #
+    (!A0 & !A1 & !A3 & A4 & !A5 & !A6 & !A7) #
+    (A1 & !A2 & A4 & A5 & A6 & !A7) #
+    (!A0 & A1 & A3 & !A4 & !A5 & A6 & A7) #
+    (!A0 & !A1 & A2 & A3 & A4 & A5 & A6 & A7) #
+    (!A1 & A3 & A4 & A5 & !A6 & !A7) #
+    (A0 & A1 & A3 & !A4 & !A5 & A6 & !A7) #
+    (!A1 & A3 & A4 & !A5 & A6 & !A7) #
+    (A0 & A2 & A3 & A4 & !A6 & !A7) #
+    (A0 & A1 & A2 & A3 & A4 & !A5 & A6 & A7)
+);

@@ -1,0 +1,109 @@
+# ATF150x PROM adapter
+
+A small two-board stack that replaces a bipolar **DIP-16 PROM** (82S23, 82S123, 82S126, 82S129 …) or a
+small 16-pin logic IC with an **ATF1502AS / ATF1504AS CPLD**. It plugs into the original socket, needs no
+wires, and is programmed in-circuit-style over JTAG.
+
+It was built to repair a **PDP-11/05 (KD11-B, M7260 microcode ROMs)**, whose open-collector PROMs are
+dead or unobtainable. The key requirement: the replacement must behave like **real open collector** –
+every output either sinks LOW or is high impedance, it never drives HIGH.
+
+```
+ PROM socket (DIP-16)  ->  bottom board (DIP-16 pins, straight tracks)
+                           top board    (ATF150x TQFP-44, 2x 100 nF, 2x3 JTAG pads)
+```
+
+* PCB: 2 layers, 16.6 x 25.7 mm per board, KiCad 9 sources and Gerbers in `hardware/rev_j/`
+* Chip: `ATF1502AS-10AU44` (32 macrocells) or `ATF1504AS` (64 macrocells), same TQFP-44 footprint and pinout
+* JTAG: 2x3 pads, 2.54 mm pitch (top row TDI, +5V, TDO / bottom row TMS, GND, TCK)
+* Optional pogo-pin holder for the JTAG pads in `hardware/jig/` (STL + parametric generator, **not tested with real pogo pins**)
+
+## What is in the repo
+
+| Path | Contents |
+|---|---|
+| `hardware/rev_j/` | KiCad projects (`top/`, `bottom/`), Gerber ZIPs, `assign.json` (DIP pin -> TQFP pin) |
+| `hardware/jig/` | JTAG pogo-pin holder |
+| `tools/promgen.py` | PROM image -> CUPL -> fit -> verify -> JED -> SVF in one command |
+| `tools/jed2svf.py`, `tools/program.sh`, `tools/verify_dump.py` | SVF conversion, urjtag programming, read-back compare |
+| `examples/` | Ready-to-burn demo images (see table), 74S158 logic replacement, self-test images |
+| `docs/` | [Pinout](docs/pinout.md), [programming](docs/programming.md), [how it works / lessons](docs/how-it-works.md) |
+
+## Demo images
+
+All are DEC KD11-B (M7260) microcode ROMs. Every example folder has the `.bin` image, the CUPL source, the
+JEDEC file, the SVF, the fitter log and the pin report.
+
+| Image | PROM | Terms | ATF1502 | ATF1504 | Status |
+|---|---|---|---|---|---|
+| `23A03A1` | 32x8 open collector, ALU control (M7260 sheet 4) | 27 | fits | – | read back OK |
+| `23A05A1` | 32x8 open collector (M7260 sheet 6) | 16 | fits | – | read back OK, **running in the machine** |
+| `23A11A1` | 32x8 open collector | 8 | fits | – | netlist verified only, never burned |
+| `23A05A2` | 256x4 open collector (82S126) | 128 | does not fit | fits | netlist verified only |
+| `23A10A2` | 256x4 open collector | 159 | does not fit | fits | read back OK, **running in the machine** |
+| `23A04A2` | 256x4 open collector | 160 | does not fit | fits | read back OK |
+| `74S158` | quad 2:1 mux (logic replacement, DIP-16 pinout) | – | fits | pld only | runs in the machine (verified) |
+| `selftest` | OCLOW / OCHIGH bring-up patterns | – | fits | – | used to bring up the board |
+
+"Netlist verified" means the fitted netlist was checked against the `.bin` for every address and both
+/CE levels (0 mismatches). "Read back" means the burned adapter was read in a PROM programmer and
+matched the image byte for byte. The examples were regenerated with `promgen.py`; they are functionally
+identical to, but not byte-identical with, the images that were burned earlier.
+
+## Quick start
+
+Prerequisites (none of these are in the repo):
+
+* `espresso` (Berkeley logic minimiser)
+* WinCUPL + the Atmel fitters run under `wine` (set `WINCUPL=~/.wine/drive_c/Wincupl`)
+* [whitequark/prjbureau](https://github.com/whitequark/prjbureau) for `util.fuseconv` (set `PRJBUREAU=/path/to/prjbureau`, needs `bitarray`)
+* `urjtag` and a [DirtyJTAG](https://github.com/jeanthom/DirtyJTAG) probe (Raspberry Pi Pico)
+
+```sh
+# 32x8 open-collector PROM image -> fitted JED + SVF for the ATF1502
+python3 tools/promgen.py examples/23A05A1/23A05A1.bin --type 82s123 --device 1502 --name 23A05A1 --outdir out
+
+# 256x4 needs the bigger chip
+python3 tools/promgen.py examples/23A10A2/23A10A2.bin --type 82s126 --device 1504 --name 23A10A2 --outdir out
+
+# program (about 3 minutes) and read back
+tools/program.sh out/23A05A1_1502.svf
+MINIPRO_PROM_READ_DELAY_US=1000 minipro -p 82S123 -r dump.bin
+python3 tools/verify_dump.py examples/23A05A1/23A05A1.bin dump.bin
+```
+
+`promgen.py` refuses to produce an SVF unless the design fits, the fitter kept every pin where
+`assign.json` put it, and the fitted netlist reproduces the image exactly.
+
+## Image format
+
+One byte per word, little-endian bit order: **bit 0 of the byte = data pin 0** (D0 / Y1). A stored `0` makes
+the output sink LOW (enabled), a stored `1` leaves it high impedance. For a 32x8 PROM the address is
+`EDCBA` with `A` the least significant bit.
+
+## Limits worth knowing
+
+* **Open collector eats product terms.** Each output's enable is `SELECT & (all addresses where the bit is 0)`.
+  An ATF1502 has 32 macrocells x 5 product terms, so about 130 terms total are realistic. 256x4 PROMs with
+  ~130-160 terms need the **ATF1504**.
+* **TQFP pins 37-40 are input-only** (GCLK1, OE1, GCLR, OE2/GCLK2). Rev I put a PROM output there and was
+  therefore broken; Rev J avoids them.
+* The CPLD runs at **5 V**. The DirtyJTAG probe's TDO input is 3.3 V: check your level shifting.
+* Reading the adapter in a PROM programmer works only because the programmer's pull-ups / sense levels turn
+  a high-impedance output into a `1`. Use a read delay (`MINIPRO_PROM_READ_DELAY_US`) if your tool supports it.
+
+## History: Rev I -> Rev J
+
+Rev I numbered the TQFP-44 clockwise, so the chip was mirrored, and it put a PROM output on an input-only
+pin. No rotation of the chip puts GND and VCC on the right pads at the same time, so Rev J is a full
+re-layout. Rev I is not included.
+
+## License
+
+Not chosen yet – add a `LICENSE` before publishing (for example MIT for `tools/`, CERN-OHL-P or CC-BY-SA for
+`hardware/`). The microcode images are DEC data; check the status of the original listings before
+redistributing them.
+
+## License
+
+[Beerware](LICENSE) – buy me a beer if we meet. DEC microcode images are excluded from this license.

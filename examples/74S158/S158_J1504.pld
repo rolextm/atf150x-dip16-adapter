@@ -1,0 +1,30 @@
+Name     S158_J1504;
+PartNo   S158_J1504;
+Date     27/11/2026;
+Revision 01;
+Designer ElRaupo;
+Company  ElRaupo;
+Assembly PROM_ADAPTER_REVJ;
+Location NONE;
+Device   f1504isptqfp44;
+
+/* 74S158 quad 2:1 mux, inverting, on Rev J adapter (DIP16 -> TQFP44) */
+PIN 42 = S;    /* DIP 1  */
+PIN 44 = A1;   /* DIP 2  */
+PIN  2 = B1;   /* DIP 3  */
+PIN  5 = Y1;   /* DIP 4  */
+PIN  8 = A2;   /* DIP 5  */
+PIN 10 = B2;   /* DIP 6  */
+PIN 12 = Y2;   /* DIP 7  */
+PIN 21 = Y3;   /* DIP 9  */
+PIN 23 = A3;   /* DIP 10 */
+PIN 25 = B3;   /* DIP 11 */
+PIN 27 = Y4;   /* DIP 12 */
+PIN 30 = A4;   /* DIP 13 */
+PIN 31 = B4;   /* DIP 14 */
+PIN 33 = G;    /* DIP 15, strobe active low */
+
+Y1 = !(!G & ((S & B1) # (!S & A1)));
+Y2 = !(!G & ((S & B2) # (!S & A2)));
+Y3 = !(!G & ((S & B3) # (!S & A3)));
+Y4 = !(!G & ((S & B4) # (!S & A4)));

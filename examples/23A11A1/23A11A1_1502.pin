@@ -1,0 +1,20 @@
+CHIP "23A11A1_1502" ASSIGNED TO AN TQFP44
+D0					: 42
+D1					: 44
+TDI					: 1
+D2					: 2
+D3					: 5
+TMS					: 7
+D7_OE					: 609
+D4					: 8
+D5					: 10
+D6					: 12
+nCE					: 33
+TDO					: 32
+A4					: 31
+A3					: 30
+A2					: 27
+TCK					: 26
+A1					: 25
+A0					: 23
+D7					: 21
