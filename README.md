@@ -34,8 +34,9 @@ every output either sinks LOW or is high impedance, it never drives HIGH.
 
 ## Assembly
 
-The adapter is very tight in a standard IC socket at UNIBUS (0.3" row) spacing. A normal DIP-16 socket
-works, but there is almost no clearance, so check the fit before soldering.
+The adapter is very tight height-wise: in a standard IC socket on a board in a UNIBUS backplane there is
+very little room up to the next board (UNIBUS slot spacing). It fits, but with almost no clearance, so check
+the fit before soldering.
 
 I used **0.5 mm bronze wire** as the IC pins (any stiff wire of that size works):
 
