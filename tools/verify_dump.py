@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """verify_dump.py image.bin dump.bin  - compare a minipro read-back with the image.
-Read back with:  MINIPRO_PROM_READ_DELAY_US=1000 minipro -p 82S123 -r dump.bin"""
+Read back with:  minipro -p 82S123 -r dump.bin"""
 import sys
 
 img, dump = (open(p, 'rb').read() for p in sys.argv[1:3])

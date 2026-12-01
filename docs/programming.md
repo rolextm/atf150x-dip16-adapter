@@ -1,7 +1,7 @@
 # Programming
 
-Hardware: the adapter with a 5 V supply (PROM socket or bench supply), a DirtyJTAG probe (Pico) on the
-2x3 pads, `urjtag` on the host. The SVF files from `promgen.py` / `jed2svf.py` are already patched; the
+Hardware: the adapter with a 5 V supply (PROM socket or bench supply), any JTAG programmer (the author used a
+DirtyJTAG probe on a Pico, with `urjtag` on the host) on the 2x3 pads. Any tool that plays SVF works. The SVF files from `promgen.py` / `jed2svf.py` are already patched; the
 two patches matter if you convert JEDEC files yourself.
 
 ```sh
@@ -38,7 +38,7 @@ Success is `Scanned device output matched expected TDO values` at 100 %.
 Put the adapter in a PROM programmer, select the matching profile (e.g. `82S123`) and read it back:
 
 ```sh
-MINIPRO_PROM_READ_DELAY_US=1000 minipro -p 82S123 -r dump.bin
+minipro -p 82S123 -r dump.bin
 python3 tools/verify_dump.py examples/23A05A1/23A05A1.bin dump.bin
 ```
 

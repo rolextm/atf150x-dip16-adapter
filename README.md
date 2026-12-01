@@ -62,7 +62,7 @@ Prerequisites (none of these are in the repo):
 * `espresso` (Berkeley logic minimiser)
 * WinCUPL + the Atmel fitters run under `wine` (set `WINCUPL=~/.wine/drive_c/Wincupl`)
 * [whitequark/prjbureau](https://github.com/whitequark/prjbureau) for `util.fuseconv` (set `PRJBUREAU=/path/to/prjbureau`, needs `bitarray`)
-* `urjtag` and a [DirtyJTAG](https://github.com/jeanthom/DirtyJTAG) probe (Raspberry Pi Pico)
+* any JTAG programmer that can play SVF files. `tools/program.sh` uses `urjtag` and, for example, a [DirtyJTAG](https://github.com/jeanthom/DirtyJTAG) probe (Raspberry Pi Pico); set `CABLE=` for another one
 
 ```sh
 # 32x8 open-collector PROM image -> fitted JED + SVF for the ATF1502
@@ -73,7 +73,7 @@ python3 tools/promgen.py examples/23A10A2/23A10A2.bin --type 82s126 --device 150
 
 # program (about 3 minutes) and read back
 tools/program.sh out/23A05A1_1502.svf
-MINIPRO_PROM_READ_DELAY_US=1000 minipro -p 82S123 -r dump.bin
+minipro -p 82S123 -r dump.bin
 python3 tools/verify_dump.py examples/23A05A1/23A05A1.bin dump.bin
 ```
 
@@ -93,9 +93,9 @@ the output sink LOW (enabled), a stored `1` leaves it high impedance. For a 32x8
   ~130-160 terms need the **ATF1504**.
 * **TQFP pins 37-40 are input-only** (GCLK1, OE1, GCLR, OE2/GCLK2). Rev I put a PROM output there and was
   therefore broken; Rev J avoids them.
-* The CPLD runs at **5 V**. The DirtyJTAG probe's TDO input is 3.3 V: check your level shifting.
+* The CPLD runs at **5 V**. Check your probe's JTAG voltage: e.g. the DirtyJTAG's TDO input is 3.3 V: check your level shifting.
 * Reading the adapter in a PROM programmer works only because the programmer's pull-ups / sense levels turn
-  a high-impedance output into a `1`. Use a read delay (`MINIPRO_PROM_READ_DELAY_US`) if your tool supports it.
+  a high-impedance output into a `1`.
 
 ## History: Rev I -> Rev J
 
