@@ -93,7 +93,7 @@ the output sink LOW (enabled), a stored `1` leaves it high impedance. For a 32x8
   ~130-160 terms need the **ATF1504**.
 * **TQFP pins 37-40 are input-only** (GCLK1, OE1, GCLR, OE2/GCLK2). Rev I put a PROM output there and was
   therefore broken; Rev J avoids them.
-* The CPLD runs at **5 V**. Check your probe's JTAG voltage: e.g. the DirtyJTAG's TDO input is 3.3 V: check your level shifting.
+* The CPLD runs at **5 V**. Check your probe's JTAG voltage: e.g. the DirtyJTAG's TDO input is 3.3 V, so check your level shifting.
 * Reading the adapter in a PROM programmer works only because the programmer's pull-ups / sense levels turn
   a high-impedance output into a `1`.
 
