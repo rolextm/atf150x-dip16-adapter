@@ -26,6 +26,10 @@ every output either sinks LOW or is high impedance, it never drives HIGH.
   fitter/JTAG device files in this repo target the 5 V `AS` parts.
 * JTAG: 2x3 pads, 2.54 mm pitch (top row TDI, +5V, TDO / bottom row TMS, GND, TCK)
 
+![Two adapters installed in a KD11-B (PDP-11/05)](docs/images/kd11b-installed.jpg)
+
+*Two adapters in the microcode ROM sockets of a KD11-B.*
+
 ## What is in the repo
 
 | Path | Contents |
@@ -49,6 +53,13 @@ I used **0.5 mm bronze wire** as the IC pins (any stiff wire of that size works)
 3. Put the **top board** on top and solder it to the same 16 wire pieces.
 4. Solder the ATF150x with **hot air**.
 5. **Check every connection** (continuity, no shorts between neighbouring pins, VCC/GND) before use.
+
+## JTAG connection
+
+The 2x3 JTAG pads can be contacted with pogo pins held in a self-made clip, so nothing has to be soldered
+to the adapter:
+
+<img src="docs/images/jtag-pogo-clip.jpg" width="300" alt="Adapter in a 3D-printed clip with pogo pins on the JTAG pads">
 
 ## Demo images
 
