@@ -59,7 +59,7 @@ JEDEC file, the SVF, the fitter log and the pin report.
 | `23A05A2` | 256x4 open collector (82S126) | 128 | does not fit | fits | netlist verified only |
 | `23A10A2` | 256x4 open collector | 159 | does not fit | fits | read back OK, **running in the machine** |
 | `23A04A2` | 256x4 open collector | 160 | does not fit | fits | read back OK |
-| `74S158` | quad 2:1 mux (logic replacement, DIP-16 pinout) | – | fits | pld only | runs in the machine (verified) |
+| `74S158` | quad 2:1 mux (logic replacement, DIP-16 pinout) | – | fits | pld only | tested in the minipro, **running in the machine** |
 | `selftest` | OCLOW / OCHIGH bring-up patterns | – | fits | – | used to bring up the board |
 
 "Netlist verified" means the fitted netlist was checked against the `.bin` for every address and both
