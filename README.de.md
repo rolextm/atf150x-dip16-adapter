@@ -13,6 +13,8 @@ Wichtig: **echtes Open-Collector-Verhalten** – jeder Ausgang zieht nur nach Lo
 * Beispiele: `examples/` (23A03A1, 23A05A1, 23A11A1 auf ATF1502; 23A04A2, 23A05A2, 23A10A2 auf ATF1504; 74S158; Selbsttest)
 * Details auf Englisch: [README.md](README.md), [docs/](docs/)
 
+Aufbau: sehr knapp im Standard-IC-Sockel mit UNIBUS-Abstand. Als Beine 0,5-mm-Bronzedraht: 16 Drahtstücke in einen Präzisionssockel stecken und sehr kurz abknipsen, an die untere Platine löten, obere Platine auflegen und mit denselben Drähten verlöten, Chip mit Heißluft festlöten, alle Verbindungen prüfen.
+
 Stolpersteine: `ref_freq=1000000` bei urjtag, Verify-Maske im SVF, TQFP-Pins 37–40 sind reine Eingänge,
 256x4-OC-PROMs brauchen den ATF1504. **Nie zwei Ausgänge verdrahten, nur weil ihre Daten gleich sind** –
 auf der Platine sind es verschiedene Signale.

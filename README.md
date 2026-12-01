@@ -32,6 +32,19 @@ every output either sinks LOW or is high impedance, it never drives HIGH.
 | `examples/` | Ready-to-burn demo images (see table), 74S158 logic replacement, self-test images |
 | `docs/` | [Pinout](docs/pinout.md), [programming](docs/programming.md), [how it works / lessons](docs/how-it-works.md) |
 
+## Assembly
+
+The adapter is very tight in a standard IC socket at UNIBUS (0.3" row) spacing. A normal DIP-16 socket
+works, but there is almost no clearance, so check the fit before soldering.
+
+I used **0.5 mm bronze wire** as the IC pins (any stiff wire of that size works):
+
+1. Push 16 wire pieces into a **precision (turned-pin) socket** and cut them off very short above the socket.
+2. Solder them to the **bottom board**.
+3. Put the **top board** on top and solder it to the same 16 wire pieces.
+4. Solder the ATF150x with **hot air**.
+5. **Check every connection** (continuity, no shorts between neighbouring pins, VCC/GND) before use.
+
 ## Demo images
 
 All are DEC KD11-B (M7260) microcode ROMs. Every example folder has the `.bin` image, the CUPL source, the
@@ -100,12 +113,6 @@ the output sink LOW (enabled), a stored `1` leaves it high impedance. For a 32x8
 Rev I numbered the TQFP-44 clockwise, so the chip was mirrored, and it put a PROM output on an input-only
 pin. No rotation of the chip puts GND and VCC on the right pads at the same time, so Rev J is a full
 re-layout. Rev I is not included.
-
-## License
-
-Not chosen yet – add a `LICENSE` before publishing (for example MIT for `tools/`, CERN-OHL-P or CC-BY-SA for
-`hardware/`). The microcode images are DEC data; check the status of the original listings before
-redistributing them.
 
 ## License
 
