@@ -7,4 +7,4 @@
 - Hinten (Richtung Plan-Oberkante, weg von den Pins) Lasche mit 2 Löchern Ø2,2 mm (M2), 8 mm Abstand, 3 mm vom Rand.
 - Unterkante = Unterseite des Boards (Beine liegen auf der Clip-Platte, Board 1,6 mm dick darunter/dazwischen).
 - Zu messen/anpassen ganz oben in gen_jig.py: BARREL_D (0,99), PLUNGER_D, E, TAB_*.
-- Nicht geprüft: Höhenlage relativ zum Clip, Passform mit echten Pogo-Pins.
+- Mit echten Pogo-Pins getestet (funktioniert).
