@@ -21,14 +21,12 @@ every output either sinks LOW or is high impedance, it never drives HIGH.
 * PCB: 2 layers, 16.6 x 25.7 mm per board, EasyEDA project, JLCPCB Gerbers and KiCad 9 sources in `hardware/rev_j/`
 * Chip: `ATF1502AS-10AU44` (32 macrocells) or `ATF1504AS` (64 macrocells), same TQFP-44 footprint and pinout
 * JTAG: 2x3 pads, 2.54 mm pitch (top row TDI, +5V, TDO / bottom row TMS, GND, TCK)
-* Optional pogo-pin holder for the JTAG pads in `hardware/jig/` (STL + parametric generator, tested with real pogo pins)
 
 ## What is in the repo
 
 | Path | Contents |
 |---|---|
 | `hardware/rev_j/` | EasyEDA Pro project + JLCPCB Gerbers (as ordered), KiCad projects, `assign.json` (DIP pin -> TQFP pin) |
-| `hardware/jig/` | JTAG pogo-pin holder |
 | `tools/promgen.py` | PROM image -> CUPL -> fit -> verify -> JED -> SVF in one command |
 | `tools/jed2svf.py`, `tools/program.sh`, `tools/verify_dump.py` | SVF conversion, urjtag programming, read-back compare |
 | `examples/` | Ready-to-burn demo images (see table), 74S158 logic replacement, self-test images |

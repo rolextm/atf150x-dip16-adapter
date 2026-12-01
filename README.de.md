@@ -8,7 +8,7 @@ Nicht nur PROMs: im Prinzip lassen sich viele bis fast alle DIP-16-Bausteine (Ga
 
 Wichtig: **echtes Open-Collector-Verhalten** – jeder Ausgang zieht nur nach Low oder ist hochohmig, er treibt nie High.
 
-* Hardware: `hardware/rev_j/` (KiCad, Gerber, Pinzuordnung), Pogo-Halter in `hardware/jig/`
+* Hardware: `hardware/rev_j/` (KiCad, Gerber, Pinzuordnung)
 * Werkzeug: `tools/promgen.py` (Image → CUPL → Fit → Verifikation → JED/SVF), `tools/program.sh` (urjtag, beliebiger JTAG-Programmer)
 * Beispiele: `examples/` (23A03A1, 23A05A1, 23A11A1 auf ATF1502; 23A04A2, 23A05A2, 23A10A2 auf ATF1504; 74S158; Selbsttest)
 * Details auf Englisch: [README.md](README.md), [docs/](docs/)
