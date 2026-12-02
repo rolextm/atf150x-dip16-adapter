@@ -124,6 +124,24 @@ the output sink LOW (enabled), a stored `1` leaves it high impedance. For a 32x8
 * Reading the adapter in a PROM programmer works only because the programmer's pull-ups / sense levels turn
   a high-impedance output into a `1`.
 
+## Output drive and speed
+
+Approximate values from memory – **check the datasheets** before relying on them.
+
+| Part | I_OL (low) | I_OH (high) | Propagation delay |
+|---|---|---|---|
+| 82S123 / 82S126 (open collector) | 16 mA | – | access time ~25-50 ns |
+| 74S158 (totem pole) | 20 mA | -1 mA | ~4-6 ns typ., ~9-12 ns max |
+| ATF1502AS / ATF1504AS (`-10`) | 8 mA | -4 mA | 10 ns max (`-7`: 7.5 ns) |
+
+* The CPLD sinks less current than the originals. With normal TTL loads or a moderate pull-up this works
+  (it runs in a PDP-11/05), but with strong pull-ups or many loads the LOW level may stay too high. Measure
+  V_OL at the output; it should stay below about 0.4-0.5 V.
+* Pins drive HIGH harder than the originals, so push-pull replacements (e.g. 74S158) are uncritical there.
+* Timing is faster than a PROM and a bit slower than an S-TTL gate. Large 256x4 designs may add a few ns
+  through fold-back/expander logic.
+* The sum of all output currents per device is limited as well.
+
 ## License
 
 [Beerware](LICENSE) – buy me a beer if we meet. DEC microcode images are excluded from this license.
