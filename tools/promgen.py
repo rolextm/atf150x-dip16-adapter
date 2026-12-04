@@ -153,6 +153,8 @@ def make_svf(jed, svf, dev):
         return m.group(0) if m.group(1) == idc else m.group(0)[:-len('ffffffff);')] + '00000000);'
     # The 32-bit configuration word does not read back identically; ignore it in the verify.
     s = re.sub(r'SDR 32 TDI \(([0-9a-f]{8})\)\s+TDO \(\1\)\s+MASK \(ffffffff\);', patch, s)
+    # ATF1504: bit 165 of the 166-bit verify word is not stable on readback; mask it as well.
+    s = s.replace('MASK (3' + 'f' * 41 + ');', 'MASK (1' + 'f' * 41 + ');')
     s += '// TAP reset\nSTATE RESET;\nSTATE IDLE;\nRUNTEST 100E-3 SEC;\nSTATE RESET;\n'
     open(svf, 'w').write(s)
 

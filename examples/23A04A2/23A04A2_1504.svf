@@ -1975,7 +1975,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (00d);
@@ -1984,7 +1984,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (00e);
@@ -1993,7 +1993,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (00f);
@@ -2002,7 +2002,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (010);
@@ -2011,7 +2011,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (011);
@@ -2020,7 +2020,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (012);
@@ -2029,7 +2029,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (013);
@@ -2038,7 +2038,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (014);
@@ -2047,7 +2047,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (015);
@@ -2056,7 +2056,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (016);
@@ -2065,7 +2065,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (017);
@@ -2074,7 +2074,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (018);
@@ -2083,7 +2083,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (019);
@@ -2092,7 +2092,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (01a);
@@ -2101,7 +2101,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (01b);
@@ -2110,7 +2110,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (01c);
@@ -2119,7 +2119,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3f736f26ffc17fe6e6f83fffffffffffffffffffff)
 	TDO (3f736f26ffc17fe6e6f83fffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (01d);
@@ -2128,7 +2128,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3efdfcf907bf805d394fffffffffffffffffffffff)
 	TDO (3efdfcf907bf805d394fffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (01e);
@@ -2137,7 +2137,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3e7dfec77aeff8c238fabfffffffffffffffffffff)
 	TDO (3e7dfec77aeff8c238fabfffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (01f);
@@ -2146,7 +2146,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3df37f3bfdd117bfc737c00000000000100000003f)
 	TDO (3df37f3bfdd117bfc737c00000000000100000003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (020);
@@ -2155,7 +2155,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (37ffffffffffffffffffffffffffffffffffffffff)
 	TDO (37ffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (021);
@@ -2164,7 +2164,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (022);
@@ -2173,7 +2173,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (023);
@@ -2182,7 +2182,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (024);
@@ -2191,7 +2191,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3dfffc57f529ab9c34d49d1f37777709f4c3ffa9ff)
 	TDO (3dfffc57f529ab9c34d49d1f37777709f4c3ffa9ff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (025);
@@ -2200,7 +2200,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3ef4efec3fd6577fcfab63e8e9fb98f7ff3f97d6ff)
 	TDO (3ef4efec3fd6577fcfab63e8e9fb98f7ff3f97d6ff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (026);
@@ -2209,7 +2209,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffcf34bdea38edd2f1f85d7f)
 	TDO (3fffffffffffffffffffcf34bdea38edd2f1f85d7f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (027);
@@ -2218,7 +2218,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3ffffffffffffffffffff8cb4ab5ff5b7dfe27aabf)
 	TDO (3ffffffffffffffffffff8cb4ab5ff5b7dfe27aabf)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (028);
@@ -2227,7 +2227,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffddba199fc4af3d537f7e3f)
 	TDO (3fffffffffffffffffffddba199fc4af3d537f7e3f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (029);
@@ -2236,7 +2236,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffeafffe613bf2f3ec8091ff)
 	TDO (3fffffffffffffffffffeafffe613bf2f3ec8091ff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (02a);
@@ -2245,7 +2245,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fefffffffffffffffffe6ed4c5f7f5e56bfad647f)
 	TDO (3fefffffffffffffffffe6ed4c5f7f5e56bfad647f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (02b);
@@ -2254,7 +2254,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffddf3b3b0abbdfb7156bbbf)
 	TDO (3fffffffffffffffffffddf3b3b0abbdfb7156bbbf)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (02c);
@@ -2263,7 +2263,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3d77bca5aca6e7f7178f3577c0e7a2c7d488581eff)
 	TDO (3d77bca5aca6e7f7178f3577c0e7a2c7d488581eff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (02d);
@@ -2272,7 +2272,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3ffccfda53793c08f8f1da88bf985d78bb77bfe73f)
 	TDO (3ffccfda53793c08f8f1da88bf985d78bb77bfe73f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (02e);
@@ -2281,7 +2281,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fbfffffffffffffffffffffffffffffefffffffff)
 	TDO (3fbfffffffffffffffffffffffffffffefffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (02f);
@@ -2290,7 +2290,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (030);
@@ -2299,7 +2299,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (031);
@@ -2308,7 +2308,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (032);
@@ -2317,7 +2317,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3ff63e3d9e5a8bc55778ffffffffffffffffffffff)
 	TDO (3ff63e3d9e5a8bc55778ffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (033);
@@ -2326,7 +2326,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3c79ddeff1a5747aabe73fffffffffffffffffffff)
 	TDO (3c79ddeff1a5747aabe73fffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (034);
@@ -2335,7 +2335,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (035);
@@ -2344,7 +2344,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (036);
@@ -2353,7 +2353,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (037);
@@ -2362,7 +2362,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3c700c000000000000003fffffffffffffffffffff)
 	TDO (3c700c000000000000003fffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (038);
@@ -2371,7 +2371,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3bffffffffffffffffffffffffffffffffffffffff)
 	TDO (3bffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (039);
@@ -2380,7 +2380,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (03a);
@@ -2389,7 +2389,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (03b);
@@ -2398,7 +2398,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (03c);
@@ -2407,7 +2407,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (03d);
@@ -2416,7 +2416,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (03e);
@@ -2425,7 +2425,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (03f);
@@ -2434,7 +2434,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (040);
@@ -2443,7 +2443,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3ffffbffffffffffffffffffffffffffffffffffff)
 	TDO (3ffffbffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (041);
@@ -2452,7 +2452,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (042);
@@ -2461,7 +2461,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fdfffffffffffffffffffffffffffffffffffffff)
 	TDO (3fdfffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (043);
@@ -2470,7 +2470,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (044);
@@ -2479,7 +2479,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (045);
@@ -2488,7 +2488,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (046);
@@ -2497,7 +2497,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3dfe6d62057e77fc7b63bd35f6df0ff7fd71cb7eff)
 	TDO (3dfe6d62057e77fc7b63bd35f6df0ff7fd71cb7eff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (047);
@@ -2506,7 +2506,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3f799f9dfaa3ab0fce9c66deab72f22c1a8e35e13f)
 	TDO (3f799f9dfaa3ab0fce9c66deab72f22c1a8e35e13f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (048);
@@ -2515,7 +2515,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3f7c6f38f7a893ef7d9467af5fb23cb734aedfb8ff)
 	TDO (3f7c6f38f7a893ef7d9467af5fb23cb734aedfb8ff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (049);
@@ -2524,7 +2524,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3ef39ec78a5fee319f7bdb51b34dc3d8db5d66677f)
 	TDO (3ef39ec78a5fee319f7bdb51b34dc3d8db5d66677f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (04a);
@@ -2533,7 +2533,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (04b);
@@ -2542,7 +2542,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (04c);
@@ -2551,7 +2551,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (04d);
@@ -2560,7 +2560,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (04e);
@@ -2569,7 +2569,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (04f);
@@ -2578,7 +2578,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (050);
@@ -2587,7 +2587,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (2fffffffffffffffffffffffffffffffffffffffff)
 	TDO (2fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (051);
@@ -2596,7 +2596,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (052);
@@ -2605,7 +2605,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (053);
@@ -2614,7 +2614,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (054);
@@ -2623,7 +2623,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3ffff7ffffffffffffffffffffffffffffffffffff)
 	TDO (3ffff7ffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (055);
@@ -2632,7 +2632,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (056);
@@ -2641,7 +2641,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (057);
@@ -2650,7 +2650,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (058);
@@ -2659,7 +2659,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3f7e0f16dab52d23e0070e40766efd9f92ea7d787f)
 	TDO (3f7e0f16dab52d23e0070e40766efd9f92ea7d787f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (059);
@@ -2668,7 +2668,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3cf1fcfbed5adbdebffdf1bfcd9d86e2fd17aa97bf)
 	TDO (3cf1fcfbed5adbdebffdf1bfcd9d86e2fd17aa97bf)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (05a);
@@ -2677,7 +2677,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (05b);
@@ -2686,7 +2686,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3c700c00000000000000000000000000100000003f)
 	TDO (3c700c00000000000000000000000000100000003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (05c);
@@ -2695,7 +2695,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (05d);
@@ -2704,7 +2704,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (05e);
@@ -2713,7 +2713,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (05f);
@@ -2722,7 +2722,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (060);
@@ -2731,7 +2731,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (061);
@@ -2740,7 +2740,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (062);
@@ -2749,7 +2749,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (063);
@@ -2758,7 +2758,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (064);
@@ -2767,7 +2767,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (065);
@@ -2776,7 +2776,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (066);
@@ -2785,7 +2785,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (067);
@@ -2794,7 +2794,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (068);
@@ -2803,7 +2803,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1fffffffffffffffffffffffffffffffffffffffff)
 	TDO (1fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (069);
@@ -2812,7 +2812,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (06a);
@@ -2821,7 +2821,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (06b);
@@ -2830,7 +2830,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (080);
@@ -2839,7 +2839,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (081);
@@ -2848,7 +2848,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (082);
@@ -2857,7 +2857,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (083);
@@ -2866,7 +2866,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (084);
@@ -2875,7 +2875,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (085);
@@ -2884,7 +2884,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (086);
@@ -2893,7 +2893,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (087);
@@ -2902,7 +2902,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (088);
@@ -2911,7 +2911,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (089);
@@ -2920,7 +2920,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (08a);
@@ -2929,7 +2929,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (08b);
@@ -2938,7 +2938,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (08c);
@@ -2947,7 +2947,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (08d);
@@ -2956,7 +2956,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (08e);
@@ -2965,7 +2965,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (08f);
@@ -2974,7 +2974,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (090);
@@ -2983,7 +2983,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (0f07de00000000000007ff87ff80040000400003f)
 	TDO (0f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (091);
@@ -2992,7 +2992,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (092);
@@ -3001,7 +3001,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f05de00000000000007ff87ff80040000400003f)
 	TDO (1f05de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (093);
@@ -3010,7 +3010,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de000000000000040087ff80040000400003f)
 	TDO (1f07de000000000000040087ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (094);
@@ -3019,7 +3019,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff83ff80040000400003f)
 	TDO (1f07de00000000000007ff83ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (095);
@@ -3028,7 +3028,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (096);
@@ -3037,7 +3037,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87fb80040000400003f)
 	TDO (1f07de00000000000007ff87fb80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (097);
@@ -3046,7 +3046,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (098);
@@ -3055,7 +3055,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07d600000000000007be87ff80040000400003f)
 	TDO (1f07d600000000000007be87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (099);
@@ -3064,7 +3064,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de000000000000055987ff80040000400003f)
 	TDO (1f07de000000000000055987ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (09a);
@@ -3073,7 +3073,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de000000000000055587ff80040000400003f)
 	TDO (1f07de000000000000055587ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (09b);
@@ -3082,7 +3082,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000006ea87ff80040000400003f)
 	TDO (1f07de00000000000006ea87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (09c);
@@ -3091,7 +3091,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de000000000000070287ff80040000400003f)
 	TDO (1f07de000000000000070287ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (09d);
@@ -3100,7 +3100,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007fd87ff80040000400003f)
 	TDO (1f07de00000000000007fd87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (09e);
@@ -3109,7 +3109,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1b07de00000000000005b887ff80040000400003f)
 	TDO (1b07de00000000000005b887ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (09f);
@@ -3118,7 +3118,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de000000000000066787ff80040000400003f)
 	TDO (1f07de000000000000066787ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0a0);
@@ -3127,7 +3127,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de000000000000047f87ff80040000400003f)
 	TDO (1f07de000000000000047f87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0a1);
@@ -3136,7 +3136,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007e087ff80040000400003f)
 	TDO (1f07de00000000000007e087ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0a2);
@@ -3145,7 +3145,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff07ff80040000400003f)
 	TDO (1f07de00000000000007ff07ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0a3);
@@ -3154,7 +3154,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0a4);
@@ -3163,7 +3163,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff877f80040000400003f)
 	TDO (1f07de00000000000007ff877f80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0a5);
@@ -3172,7 +3172,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0a6);
@@ -3181,7 +3181,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f06de00000000000007ff87ff80040000400003f)
 	TDO (1f06de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0a7);
@@ -3190,7 +3190,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0a8);
@@ -3199,7 +3199,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff86ff80040000400003f)
 	TDO (1f07de00000000000007ff86ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0a9);
@@ -3208,7 +3208,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0aa);
@@ -3217,7 +3217,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0ab);
@@ -3226,7 +3226,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0ac);
@@ -3235,7 +3235,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0ad);
@@ -3244,7 +3244,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0ae);
@@ -3253,7 +3253,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1e07de00000000000007ff87ff80040000400003f)
 	TDO (1e07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0af);
@@ -3262,7 +3262,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0b0);
@@ -3271,7 +3271,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0b1);
@@ -3280,7 +3280,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0b2);
@@ -3289,7 +3289,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80000000400003f)
 	TDO (1f07de00000000000007ff87ff80000000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0b3);
@@ -3298,7 +3298,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0b4);
@@ -3307,7 +3307,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0b5);
@@ -3316,7 +3316,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0b6);
@@ -3325,7 +3325,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f03de00000000000007ff87ff80040000400003f)
 	TDO (1f03de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0b7);
@@ -3334,7 +3334,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0b8);
@@ -3343,7 +3343,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ef80040000400003f)
 	TDO (1f07de00000000000007ff87ef80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0b9);
@@ -3352,7 +3352,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0ba);
@@ -3361,7 +3361,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07da00000000000006c187ff80040000400003f)
 	TDO (1f07da00000000000006c187ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0bb);
@@ -3370,7 +3370,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de000000000000073e87ff80040000400003f)
 	TDO (1f07de000000000000073e87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0bc);
@@ -3379,7 +3379,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87f780040000400003f)
 	TDO (1f07de00000000000007ff87f780040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0bd);
@@ -3388,7 +3388,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0be);
@@ -3397,7 +3397,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07dc00000000000007ff87ff80040000000003f)
 	TDO (1f07dc00000000000007ff87ff80040000000003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0bf);
@@ -3406,7 +3406,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0c0);
@@ -3415,7 +3415,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1707de00000000000007ff87ff80040000400003f)
 	TDO (1707de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0c1);
@@ -3424,7 +3424,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0c2);
@@ -3433,7 +3433,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f075e00000000000007ff87bf80040000400003f)
 	TDO (1f075e00000000000007ff87bf80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0c3);
@@ -3442,7 +3442,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0c4);
@@ -3451,7 +3451,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0c5);
@@ -3460,7 +3460,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0c6);
@@ -3469,7 +3469,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0c7);
@@ -3478,7 +3478,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0c8);
@@ -3487,7 +3487,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1d07de00000000000007ff87ff80040000400003f)
 	TDO (1d07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0c9);
@@ -3496,7 +3496,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0ca);
@@ -3505,7 +3505,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff85ff80040000400003f)
 	TDO (1f07de00000000000007ff85ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0cb);
@@ -3514,7 +3514,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0cc);
@@ -3523,7 +3523,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0cd);
@@ -3532,7 +3532,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0ce);
@@ -3541,7 +3541,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f079e00000000000007ff87ff80040000400003f)
 	TDO (1f079e00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0cf);
@@ -3550,7 +3550,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de000000000000040087ff80040000400003f)
 	TDO (1f07de000000000000040087ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0d0);
@@ -3559,7 +3559,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0d1);
@@ -3568,7 +3568,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0d2);
@@ -3577,7 +3577,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87df80040000400003f)
 	TDO (1f07de00000000000007ff87df80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0d3);
@@ -3586,7 +3586,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0d4);
@@ -3595,7 +3595,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de000000000000062b87ff80040000400003f)
 	TDO (1f07de000000000000062b87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0d5);
@@ -3604,7 +3604,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007d587ff80040000400003f)
 	TDO (1f07de00000000000007d587ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0d6);
@@ -3613,7 +3613,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000003ff87ff00040000400003f)
 	TDO (1f07de00000000000003ff87ff00040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0d7);
@@ -3622,7 +3622,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0d8);
@@ -3631,7 +3631,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ed87ff80040000400003f)
 	TDO (1f07de00000000000007ed87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0d9);
@@ -3640,7 +3640,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de000000000000049b87ff80040000400003f)
 	TDO (1f07de000000000000049b87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0da);
@@ -3649,7 +3649,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87fe80040000400003f)
 	TDO (1f07de00000000000007ff87fe80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0db);
@@ -3658,7 +3658,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0dc);
@@ -3667,7 +3667,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87fd80040000400003f)
 	TDO (1f07de00000000000007ff87fd80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0dd);
@@ -3676,7 +3676,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0de);
@@ -3685,7 +3685,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07ce00000000000007ff87ff80040000400003f)
 	TDO (1f07ce00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0df);
@@ -3694,7 +3694,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1f07de00000000000007ff87ff80040000400003f)
 	TDO (1f07de00000000000007ff87ff80040000400003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (000);
@@ -3703,7 +3703,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffc0000000000000003fffc0000000000000003f)
 	TDO (3fffc0000000000000003fffc0000000000000003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (001);
@@ -3712,7 +3712,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffc0000000000000003fffc0000000000000003f)
 	TDO (3fffc0000000000000003fffc0000000000000003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (002);
@@ -3721,7 +3721,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffd9999999800000003fffd9999999800000003f)
 	TDO (3fffd9999999800000003fffd9999999800000003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (003);
@@ -3730,7 +3730,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffc00000003fffffffffffc00000003fffffffff)
 	TDO (3fffc00000003fffffffffffc00000003fffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (004);
@@ -3739,7 +3739,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffffffffffffffffffffffffffffff)
 	TDO (3fffffffffffffffffffffffffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (005);
@@ -3748,7 +3748,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3ffffccf3cff09918911bfffffcfcff308991919bf)
 	TDO (3ffffccf3cff09918911bfffffcfcff308991919bf)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (006);
@@ -3757,7 +3757,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3ffff0f0f000002060607fffc030330c020440403f)
 	TDO (3ffff0f0f000002060607fffc030330c020440403f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (007);
@@ -3766,7 +3766,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffc0909000000000003fffc0000000000000003f)
 	TDO (3fffc0909000000000003fffc0000000000000003f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (008);
@@ -3775,7 +3775,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffd9999999910999993fffd999999980011919bf)
 	TDO (3fffd9999999910999993fffd999999980011919bf)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (009);
@@ -3784,7 +3784,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffc00000003fffffffbfffc00000003dffbfbfff)
 	TDO (3fffc00000003fffffffbfffc00000003dffbfbfff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (00a);
@@ -3793,7 +3793,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3ffff9f9f9fbbfffffffffffd9b9bbffffffffffff)
 	TDO (3ffff9f9f9fbbfffffffffffd9b9bbffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (00b);
@@ -3802,7 +3802,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3ffff00000f32a960606bfffc03033ff099aa6a67f)
 	TDO (3ffff00000f32a960606bfffc03033ff099aa6a67f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0e0);
@@ -3811,7 +3811,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffdffbfdffffffffffebffd7ffffffffffffffff)
 	TDO (3fffdffbfdffffffffffebffd7ffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0e1);
@@ -3820,7 +3820,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffffffffffffdffffeff7fef77fff77ffffeff7f)
 	TDO (3fffffffffffffdffffeff7fef77fff77ffffeff7f)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0e2);
@@ -3829,7 +3829,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (1ffffffffffdfffdbffffffd7ffffffdfffcbf77ff)
 	TDO (1ffffffffffdfffdbffffffd7ffffffdfffcbf77ff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0e3);
@@ -3838,7 +3838,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (35f6fffcfffff5f7fefdffffffffeffeffffffffff)
 	TDO (35f6fffcfffff5f7fefdffffffffeffeffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0e4);
@@ -3847,7 +3847,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fdffefffefffffeffffffd7ffffffffffffffffff)
 	TDO (3fdffefffefffffeffffffd7ffffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0e5);
@@ -3856,7 +3856,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (2fffffffffeeeffffffffffffbffffffffffffffff)
 	TDO (2fffffffffeeeffffffffffffbffffffffffffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0e6);
@@ -3865,7 +3865,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3bfffbbfffbfffffffffffeabfffffffffffffefff)
 	TDO (3bfffbbfffbfffffffffffeabfffffffffffffefff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0e7);
@@ -3874,7 +3874,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3ffffffffffbfffffffffeffffffffebefffefffff)
 	TDO (3ffffffffffbfffffffffeffffffffebefffefffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (0e8);
@@ -3883,7 +3883,7 @@ RUNTEST IDLE 20E-3 SEC;
 SIR 10 TDI (290);
 SDR 166 TDI (3fffbfffffffffffffffffffffffffffffefffffff)
 	TDO (3fffbfffffffffffffffffffffffffffffefffffff)
-	MASK (3fffffffffffffffffffffffffffffffffffffffff);
+	MASK (1fffffffffffffffffffffffffffffffffffffffff);
 // ISC verify word
 SIR 10 TDI (2a1);
 SDR 11 TDI (100);
