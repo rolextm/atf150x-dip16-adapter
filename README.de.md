@@ -10,7 +10,7 @@ Wichtig: **echtes Open-Collector-Verhalten** – jeder Ausgang zieht nur nach Lo
 
 * Hardware: `hardware/rev_j/` (KiCad, Gerber, Pinzuordnung)
 * Werkzeug: `tools/promgen.py` (Image → CUPL → Fit → Verifikation → JED/SVF), `tools/program.sh` (urjtag, beliebiger JTAG-Programmer)
-* Beispiele: `examples/` (23A03A1, 23A05A1, 23A11A1 auf ATF1502; 23A04A2, 23A05A2, 23A10A2 auf ATF1504; 74S158; Selbsttest)
+* Beispiele: `examples/` (23A03A1, 23A05A1, 23A06A1, 23A11A1 auf ATF1502; 23A04A2, 23A05A2, 23A10A2 auf ATF1504; 74S158; Selbsttest)
 * Details auf Englisch: [README.md](README.md), [docs/](docs/)
 
 Aufbau: sehr knapp in der Höhe: im Standard-IC-Sockel passt es im UNIBUS-Backplane-Slotabstand nur mit wenig Luft bis zur nächsten Platine. Als Beine 0,5-mm-Bronzedraht: 16 Drahtstücke in einen Präzisionssockel stecken und sehr kurz abknipsen, an die untere Platine löten, obere Platine auflegen und mit denselben Drähten verlöten, Chip mit Heißluft festlöten, alle Verbindungen prüfen.

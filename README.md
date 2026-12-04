@@ -70,6 +70,7 @@ JEDEC file, the SVF, the fitter log and the pin report.
 |---|---|---|---|---|---|
 | `23A03A1` | 32x8 open collector, ALU control (M7260 sheet 4) | 27 | fits | – | read back OK |
 | `23A05A1` | 32x8 open collector (M7260 sheet 6) | 16 | fits | – | read back OK, **running in the machine** |
+| `23A06A1` | 32x8 open collector, shift/rotate control (M7260 sheet 7) | 30 | fits | – | programmed (netlist verified), read-back pending |
 | `23A11A1` | 32x8 open collector | 8 | fits | – | netlist verified only, never burned |
 | `23A05A2` | 256x4 open collector (82S126) | 128 | does not fit | fits | netlist verified only |
 | `23A10A2` | 256x4 open collector | 158 | does not fit | fits | read back OK (0 mismatches), **running in the machine** |

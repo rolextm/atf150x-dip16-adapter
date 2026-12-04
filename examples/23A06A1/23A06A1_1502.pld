@@ -1,0 +1,97 @@
+Name     23A06A1_1502;
+PartNo   23A06A1_1502;
+Date     01/01/2026;
+Revision 01;
+Designer X;
+Company  X;
+Assembly PROM_ADAPTER_REVJ;
+Location NONE;
+Device   f1502isptqfp44;
+
+/* 32x8 (82S23 = open collector, 82S123 = tri-state); mode oc; pins per hardware/rev_j/assign.json */
+PIN 23 = A0;   /* PROM pin 10 */
+PIN 25 = A1;   /* PROM pin 11 */
+PIN 27 = A2;   /* PROM pin 12 */
+PIN 30 = A3;   /* PROM pin 13 */
+PIN 31 = A4;   /* PROM pin 14 */
+PIN 42 = D0;   /* PROM pin 1 */
+PIN 44 = D1;   /* PROM pin 2 */
+PIN  2 = D2;   /* PROM pin 3 */
+PIN  5 = D3;   /* PROM pin 4 */
+PIN  8 = D4;   /* PROM pin 5 */
+PIN 10 = D5;   /* PROM pin 6 */
+PIN 12 = D6;   /* PROM pin 7 */
+PIN 21 = D7;   /* PROM pin 9 */
+PIN 33 = nCE;   /* PROM pin 15 */
+
+SELECT = !nCE;
+
+/* D0: 1 product terms (output LOW) */
+D0 = 'b'0;
+D0.OE = SELECT & (
+    (A0 & A1 & !A2 & !A3 & !A4)
+);
+
+/* D1: 3 product terms (output LOW) */
+D1 = 'b'0;
+D1.OE = SELECT & (
+    (!A0 & !A1 & !A3 & A4) #
+    (A2 & !A3 & !A4) #
+    (!A0 & !A1 & A2 & !A4)
+);
+
+/* D2: 3 product terms (output LOW) */
+D2 = 'b'0;
+D2.OE = SELECT & (
+    (!A0 & A1 & !A2 & A3 & !A4) #
+    (!A0 & !A1 & A2 & A3 & !A4) #
+    (!A0 & !A1 & !A3 & A4)
+);
+
+/* D3: 7 product terms (output LOW) */
+D3 = 'b'0;
+D3.OE = SELECT & (
+    (!A0 & !A2 & A3 & !A4) #
+    (!A0 & !A1 & A3 & !A4) #
+    (A1 & !A2 & A3 & A4) #
+    (!A0 & !A1 & !A3 & A4) #
+    (A2 & !A3 & !A4) #
+    (A0 & A1 & !A3 & !A4) #
+    (!A1 & !A2 & A3 & !A4)
+);
+
+/* D4: 3 product terms (output LOW) */
+D4 = 'b'0;
+D4.OE = SELECT & (
+    (A1 & A2 & !A3 & !A4) #
+    (!A0 & !A1 & !A3 & A4) #
+    (!A0 & !A1 & A2 & A3 & !A4)
+);
+
+/* D5: 3 product terms (output LOW) */
+D5 = 'b'0;
+D5.OE = SELECT & (
+    (!A0 & !A1 & A2 & A3 & !A4) #
+    (!A0 & !A1 & !A3 & A4) #
+    (!A0 & !A1 & !A2 & A4)
+);
+
+/* D6: 5 product terms (output LOW) */
+D6 = 'b'0;
+D6.OE = SELECT & (
+    (!A0 & !A1 & !A3 & A4) #
+    (A0 & A1 & !A2 & !A4) #
+    (!A0 & !A1 & A3 & !A4) #
+    (!A0 & A1 & !A2 & A3 & A4) #
+    (A0 & !A1 & !A2 & A3)
+);
+
+/* D7: 5 product terms (output LOW) */
+D7 = 'b'0;
+D7.OE = SELECT & (
+    (!A1 & !A2 & A3 & A4) #
+    (A0 & !A2 & A3 & !A4) #
+    (!A0 & !A1 & !A3 & A4) #
+    (!A0 & !A1 & A2 & A3 & !A4) #
+    (!A0 & !A2 & A3 & A4)
+);
