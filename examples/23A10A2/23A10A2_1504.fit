@@ -1,4 +1,4 @@
-Atmel ATF1504 Fitter Version 1918 ,running Tue Dec 01 13:15:12 2026
+Atmel ATF1504 Fitter Version 1918 ,running Fri Dec 04 12:19:07 2026
 
 
 
@@ -56,10 +56,6 @@ fit1504
 ---------------------------------------------------------
  Fitter_Pass 2, Preassign = KEEP, CASCADE_LOGIC : (TRY) 
  ... 
- ## Warning : Placement fail 
----------------------------------------------------------
- Fitter_Pass 3, Preassign = KEEP, CASCADE_LOGIC : (OFF) 
- ... 
 
 Performing global Output Enable pin assignments ...
 
@@ -75,72 +71,54 @@ Final global control pins assignment (if applicable)...
 
 Performing input pin pre-assignments ...
 ------------------------------------
-D2.OE equation needs patching.
-D0.OE equation needs patching.
-D3.OE equation needs patching.
 D1.OE equation needs patching.
+D3.OE equation needs patching.
+D0.OE equation needs patching.
+D2.OE equation needs patching.
 4 control equations need patching
 
 Attempt to place floating signals ...
 ------------------------------------
-XXL_43 is placed at feedback node 601 (MC 1)
-XXL_40 is placed at feedback node 602 (MC 2)
 A3 is placed at pin 5 (MC 3)
-XXL_39 is placed at feedback node 603 (MC 3)
-XXL_41 is placed at feedback node 604 (MC 4)
 A4 is placed at pin 2 (MC 5)
-XXL_38 is placed at feedback node 605 (MC 5)
-XXL_36 is placed at feedback node 606 (MC 6)
-XXL_37 is placed at feedback node 607 (MC 7)
 TDI is placed at pin 1 (MC 8)
-XXL_35 is placed at feedback node 608 (MC 8)
-XXL_32 is placed at feedback node 609 (MC 9)
-XXL_30 is placed at feedback node 610 (MC 10)
+D1.OE is placed at feedback node 608 (MC 8)
+XXL_31 is placed at feedback node 609 (MC 9)
+XXL_29 is placed at feedback node 610 (MC 10)
 A5 is placed at pin 44 (MC 11)
-XXL_31 is placed at feedback node 611 (MC 11)
-XXL_29 is placed at feedback node 612 (MC 12)
-XXL_28 is placed at feedback node 613 (MC 13)
-XXL_42 is placed at feedback node 614 (MC 14)
-XXL_33 is placed at feedback node 615 (MC 15)
+XXL_30 is placed at feedback node 611 (MC 11)
+XXL_28 is placed at feedback node 612 (MC 12)
+XXL_27 is placed at feedback node 613 (MC 13)
+XXL_32 is placed at feedback node 614 (MC 14)
+XXL_43 is placed at feedback node 615 (MC 15)
 A6 is placed at pin 42 (MC 16)
-XXL_27 is placed at feedback node 616 (MC 16)
-D2.OE is placed at feedback node 617 (MC 17)
-XXL_57 is placed at feedback node 618 (MC 18)
-XXL_60 is placed at feedback node 619 (MC 19)
-XXL_58 is placed at feedback node 620 (MC 20)
+XXL_33 is placed at feedback node 616 (MC 16)
+XXL_41 is placed at feedback node 617 (MC 17)
+XXL_38 is placed at feedback node 618 (MC 18)
+XXL_42 is placed at feedback node 619 (MC 19)
+XXL_39 is placed at feedback node 620 (MC 20)
 A2 is placed at pin 12 (MC 21)
-XXL_55 is placed at feedback node 621 (MC 21)
-XXL_56 is placed at feedback node 622 (MC 22)
-XXL_52 is placed at feedback node 623 (MC 23)
-XXL_59 is placed at feedback node 624 (MC 24)
+XXL_36 is placed at feedback node 621 (MC 21)
+XXL_37 is placed at feedback node 622 (MC 22)
+XXL_35 is placed at feedback node 623 (MC 23)
+XXL_40 is placed at feedback node 624 (MC 24)
 A1 is placed at pin 10 (MC 25)
-XXL_54 is placed at feedback node 625 (MC 25)
-XXL_51 is placed at feedback node 626 (MC 26)
-XXL_50 is placed at feedback node 627 (MC 27)
-XXL_49 is placed at feedback node 628 (MC 28)
-XXL_47 is placed at feedback node 629 (MC 29)
 A0 is placed at pin 8 (MC 30)
-XXL_48 is placed at feedback node 630 (MC 30)
-XXL_46 is placed at feedback node 631 (MC 31)
 TMS is placed at pin 7 (MC 32)
-XXL_45 is placed at feedback node 632 (MC 32)
+D3.OE is placed at feedback node 632 (MC 32)
 D3 is placed at pin 21 (MC 37)
 D2 is placed at pin 23 (MC 41)
 D0.OE is placed at feedback node 644 (MC 44)
-XXL_44 is placed at feedback node 645 (MC 45)
+D2.OE is placed at feedback node 645 (MC 45)
 D1 is placed at pin 25 (MC 46)
-XXL_34 is placed at feedback node 647 (MC 47)
+XXL_44 is placed at feedback node 647 (MC 47)
 TCK is placed at pin 26 (MC 48)
-XXL_61 is placed at feedback node 648 (MC 48)
+XXL_34 is placed at feedback node 648 (MC 48)
 D0 is placed at pin 27 (MC 49)
 nCE1 is placed at pin 30 (MC 52)
 nCE2 is placed at pin 31 (MC 53)
 TDO is placed at pin 32 (MC 56)
 A7 is placed at pin 33 (MC 57)
-D3.OE is placed at feedback node 659 (MC 59)
-D1.OE is placed at feedback node 660 (MC 60)
-XXL_62 is placed at feedback node 661 (MC 61)
-XXL_53 is placed at feedback node 663 (MC 63)
 
                               V              G        
                      A  N  A  C  N  N  N  N  N  N  N  
@@ -177,107 +155,75 @@ NC = Unused I/O pins which must be unconnected on the board
 
 Universal-Interconnect-Multiplexer assignments
 ------------------------------------------------
-FanIn assignment for block A [11]
+FanIn assignment for block A [12]
 {
-A0,A2,A5,A3,A7,A4,A1,A6,
-XXL_27,
+A2,A0,A5,A3,A7,A1,A4,A6,
+XXL_35,XXL_27,
 nCE1,nCE2,
 }
 Multiplexer assignment for block A
-nCE1			(MC8	P)   : MUX 1		Ref (D52p)
-A0			(MC2	P)   : MUX 4		Ref (B30p)
-A2			(MC4	P)   : MUX 5		Ref (B21p)
-A5			(MC10	P)   : MUX 6		Ref (A11p)
-A3			(MC5	P)   : MUX 7		Ref (A3p)
+A2			(MC11	P)   : MUX 1		Ref (B21p)
+A0			(MC3	P)   : MUX 4		Ref (B30p)
+A5			(MC5	P)   : MUX 6		Ref (A11p)
+A3			(MC12	P)   : MUX 7		Ref (A3p)
 A7			(MC7	P)   : MUX 8		Ref (D57p)
-A4			(MC11	P)   : MUX 21		Ref (A5p)
-A1			(MC3	P)   : MUX 22		Ref (B25p)
-XXL_27			(MC1	FB)  : MUX 29		Ref (A16fb)
+XXL_35			(MC2	FB)  : MUX 10		Ref (B23fb)
+nCE1			(MC8	P)   : MUX 13		Ref (D52p)
+A1			(MC4	P)   : MUX 22		Ref (B25p)
+A4			(MC10	P)   : MUX 23		Ref (A5p)
+XXL_27			(MC1	FB)  : MUX 25		Ref (A13fb)
 A6			(MC6	P)   : MUX 30		Ref (A16p)
-nCE2			(MC9	P)   : MUX 37		Ref (D53p)
+nCE2			(MC9	P)   : MUX 31		Ref (D53p)
 
-FanIn assignment for block B [15]
+FanIn assignment for block B [10]
 {
-A5,A2,A0,A3,A7,A4,A1,A6,
-XXL_43,XXL_40,XXL_44,XXL_41,XXL_42,
+A2,A0,A5,A3,A7,A4,A1,A6,
 nCE1,nCE2,
 }
 Multiplexer assignment for block B
-A5			(MC14	P)   : MUX 0		Ref (A11p)
-nCE1			(MC12	P)   : MUX 1		Ref (D52p)
-A2			(MC8	P)   : MUX 5		Ref (B21p)
-A0			(MC6	P)   : MUX 6		Ref (B30p)
-A3			(MC9	P)   : MUX 7		Ref (A3p)
-A7			(MC11	P)   : MUX 8		Ref (D57p)
-XXL_43			(MC1	FB)  : MUX 10		Ref (A1fb)
-XXL_40			(MC2	FB)  : MUX 14		Ref (A2fb)
-XXL_44			(MC5	FB)  : MUX 17		Ref (C45fb)
-XXL_41			(MC3	FB)  : MUX 18		Ref (A4fb)
-A4			(MC15	P)   : MUX 21		Ref (A5p)
-A1			(MC7	P)   : MUX 22		Ref (B25p)
-XXL_42			(MC4	FB)  : MUX 27		Ref (A14fb)
-A6			(MC10	P)   : MUX 30		Ref (A16p)
-nCE2			(MC13	P)   : MUX 31		Ref (D53p)
+A2			(MC9	P)   : MUX 1		Ref (B21p)
+A0			(MC1	P)   : MUX 4		Ref (B30p)
+A5			(MC3	P)   : MUX 6		Ref (A11p)
+A3			(MC10	P)   : MUX 7		Ref (A3p)
+A7			(MC5	P)   : MUX 8		Ref (D57p)
+nCE1			(MC6	P)   : MUX 13		Ref (D52p)
+A4			(MC8	P)   : MUX 21		Ref (A5p)
+A1			(MC2	P)   : MUX 22		Ref (B25p)
+A6			(MC4	P)   : MUX 30		Ref (A16p)
+nCE2			(MC7	P)   : MUX 31		Ref (D53p)
 
-FanIn assignment for block C [25]
+FanIn assignment for block C [19]
 {
-A2,A0,A5,A3,A7,A4,A6,A1,
-D2.OE,D2.OE,D2.OE,
-XXL_39,XXL_34,XXL_32,XXL_30,XXL_29,XXL_31,XXL_36,XXL_28,XXL_37,XXL_38,XXL_33,XXL_35,
-nCE1,nCE2,
+D1.OE,D1.OE,D1.OE,
+XXL_29,XXL_37,XXL_31,XXL_36,XXL_44,XXL_28,XXL_30,XXL_34,XXL_40,XXL_32,XXL_38,XXL_41,XXL_33,XXL_42,XXL_43,XXL_39,
 }
 Multiplexer assignment for block C
-A2			(MC18	P)   : MUX 1		Ref (B21p)
-XXL_39			(MC1	FB)  : MUX 2		Ref (A3fb)
-XXL_34			(MC13	FB)  : MUX 3		Ref (C47fb)
-A0			(MC16	P)   : MUX 4		Ref (B30p)
-XXL_32			(MC6	FB)  : MUX 5		Ref (A9fb)
-A5			(MC24	P)   : MUX 6		Ref (A11p)
-XXL_30			(MC7	FB)  : MUX 7		Ref (A10fb)
-D1.OE			(MC15	FB)  : MUX 9		Ref (D60fb)
-A3			(MC19	P)   : MUX 11		Ref (A3p)
-nCE1			(MC22	P)   : MUX 13		Ref (D52p)
-D3.OE			(MC14	FB)  : MUX 15		Ref (D59fb)
-A7			(MC21	P)   : MUX 16		Ref (D57p)
-XXL_29			(MC9	FB)  : MUX 17		Ref (A12fb)
-XXL_31			(MC8	FB)  : MUX 19		Ref (A11fb)
-XXL_36			(MC3	FB)  : MUX 20		Ref (A6fb)
-A4			(MC25	P)   : MUX 23		Ref (A5p)
-D2.OE			(MC12	FB)  : MUX 24		Ref (B17fb)
-XXL_28			(MC10	FB)  : MUX 25		Ref (A13fb)
-XXL_37			(MC4	FB)  : MUX 26		Ref (A7fb)
-XXL_38			(MC2	FB)  : MUX 28		Ref (A5fb)
-A6			(MC20	P)   : MUX 30		Ref (A16p)
-nCE2			(MC23	P)   : MUX 31		Ref (D53p)
-XXL_33			(MC11	FB)  : MUX 33		Ref (A15fb)
-A1			(MC17	P)   : MUX 34		Ref (B25p)
-XXL_35			(MC5	FB)  : MUX 38		Ref (A8fb)
+XXL_29			(MC3	FB)  : MUX 1		Ref (A10fb)
+XXL_37			(MC14	FB)  : MUX 2		Ref (B22fb)
+XXL_31			(MC2	FB)  : MUX 3		Ref (A9fb)
+XXL_36			(MC13	FB)  : MUX 4		Ref (B21fb)
+D3.OE			(MC16	FB)  : MUX 5		Ref (B32fb)
+XXL_44			(MC18	FB)  : MUX 7		Ref (C47fb)
+XXL_28			(MC5	FB)  : MUX 9		Ref (A12fb)
+XXL_30			(MC4	FB)  : MUX 11		Ref (A11fb)
+XXL_34			(MC19	FB)  : MUX 15		Ref (C48fb)
+XXL_40			(MC15	FB)  : MUX 18		Ref (B24fb)
+D2.OE			(MC17	FB)  : MUX 19		Ref (C45fb)
+XXL_32			(MC6	FB)  : MUX 21		Ref (A14fb)
+XXL_38			(MC10	FB)  : MUX 22		Ref (B18fb)
+D1.OE			(MC1	FB)  : MUX 24		Ref (A8fb)
+XXL_41			(MC9	FB)  : MUX 28		Ref (B17fb)
+XXL_33			(MC8	FB)  : MUX 29		Ref (A16fb)
+XXL_42			(MC11	FB)  : MUX 30		Ref (B19fb)
+XXL_43			(MC7	FB)  : MUX 31		Ref (A15fb)
+XXL_39			(MC12	FB)  : MUX 38		Ref (B20fb)
 
-FanIn assignment for block D [19]
+FanIn assignment for block D [1]
 {
 D0.OE,
-XXL_47,XXL_56,XXL_52,XXL_45,XXL_55,XXL_48,XXL_61,XXL_59,XXL_46,XXL_53,XXL_57,XXL_50,XXL_60,XXL_49,XXL_51,XXL_54,XXL_58,XXL_62,
 }
 Multiplexer assignment for block D
-XXL_47			(MC12	FB)  : MUX 1		Ref (B29fb)
-XXL_56			(MC5	FB)  : MUX 2		Ref (B22fb)
-XXL_52			(MC6	FB)  : MUX 4		Ref (B23fb)
-XXL_45			(MC15	FB)  : MUX 5		Ref (B32fb)
-XXL_55			(MC4	FB)  : MUX 8		Ref (B21fb)
-XXL_48			(MC13	FB)  : MUX 11		Ref (B30fb)
-XXL_61			(MC17	FB)  : MUX 15		Ref (C48fb)
-XXL_59			(MC7	FB)  : MUX 18		Ref (B24fb)
-XXL_46			(MC14	FB)  : MUX 19		Ref (B31fb)
-XXL_53			(MC19	FB)  : MUX 21		Ref (D63fb)
-XXL_57			(MC1	FB)  : MUX 22		Ref (B18fb)
-XXL_50			(MC10	FB)  : MUX 23		Ref (B27fb)
-XXL_60			(MC2	FB)  : MUX 24		Ref (B19fb)
-XXL_49			(MC11	FB)  : MUX 25		Ref (B28fb)
-XXL_51			(MC9	FB)  : MUX 27		Ref (B26fb)
-XXL_54			(MC8	FB)  : MUX 31		Ref (B25fb)
-D0.OE			(MC16	FB)  : MUX 35		Ref (C44fb)
-XXL_58			(MC3	FB)  : MUX 38		Ref (B20fb)
-XXL_62			(MC18	FB)  : MUX 39		Ref (D61fb)
+D0.OE			(MC1	FB)  : MUX 25		Ref (C44fb)
 
 Creating JEDEC file 23A10A2_1504.jed ...
 
@@ -291,46 +237,46 @@ D2 = 0;
 
 D3 = 0;
 
-XXL_27 = ((A0 & !A1 & !A2 & A3 & A6 & A7 & !nCE1 & !nCE2)
-	# (A1 & A2 & A3 & A5 & !A6 & A7 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & !A1 & !A2 & A3 & !A5 & A6 & !A7 & !nCE1 & !nCE2)
-	# (A0 & !A1 & !A2 & !A3 & !A5 & !A6 & !A7 & !nCE1 & !nCE2)
-	# (A0 & !A1 & A2 & !A5 & !A6 & !nCE1 & !nCE2 & !A4));
+XXL_27 = ((!A0 & A1 & A2 & !A3 & !A6 & !A7 & !nCE1 & !nCE2)
+	# (!A1 & !A2 & !A3 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A4)
+	# (A0 & A1 & A2 & !A3 & A5 & !A6 & A7 & !nCE1 & !nCE2)
+	# (!A0 & A1 & A2 & A3 & A5 & A6 & A7 & !nCE1 & !nCE2)
+	# (!A0 & A1 & !A2 & A5 & A6 & !nCE1 & !nCE2 & A4));
 
-XXL_28 = ((!A0 & A1 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & A4)
-	# (!A0 & A1 & !A2 & A3 & A5 & !A6 & !nCE1 & !nCE2 & !A4)
-	# (A0 & A2 & A3 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & A4)
-	# (!A0 & !A1 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & A4)
-	# (A1 & A2 & A3 & !A5 & !A6 & !nCE1 & !nCE2 & A4));
+XXL_28 = ((A0 & !A1 & A5 & A6 & A7 & !nCE1 & !nCE2 & !A4)
+	# (A0 & !A1 & A2 & !A3 & !A5 & A6 & !nCE1 & !nCE2 & A4)
+	# (!A0 & !A2 & !A3 & !A5 & A6 & A7 & !nCE1 & !nCE2 & !A4)
+	# (A0 & A1 & !A5 & A6 & A7 & !nCE1 & !nCE2 & !A4)
+	# (!A1 & !A2 & !A3 & A5 & A6 & !nCE1 & !nCE2 & !A4));
 
-XXL_29 = ((!A1 & !A2 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & A1 & A2 & A3 & !A5 & !A6 & !nCE1 & !nCE2)
-	# (!A1 & !A3 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & A4)
-	# (A0 & A1 & !A2 & A5 & !A7 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & !A2 & !A3 & A5 & !A6 & !A7 & !nCE1 & !nCE2));
+XXL_29 = ((A1 & A2 & A5 & A6 & A7 & !nCE1 & !nCE2 & A4)
+	# (A0 & !A1 & !A2 & !A3 & A5 & A6 & !nCE1 & !nCE2)
+	# (A1 & A3 & !A5 & A6 & A7 & !nCE1 & !nCE2 & !A4)
+	# (!A0 & !A1 & A2 & !A5 & A7 & !nCE1 & !nCE2 & A4)
+	# (A0 & A2 & A3 & !A5 & A6 & A7 & !nCE1 & !nCE2));
 
-XXL_30 = ((A1 & A2 & !A3 & !A6 & !A7 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & A2 & A5 & !A6 & A7 & !nCE1 & !nCE2 & !A4)
-	# (A0 & !A1 & A3 & !A5 & !A7 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & !A1 & !A2 & A3 & !A6 & A7 & !nCE1 & !nCE2)
-	# (A0 & A3 & A6 & A7 & !nCE1 & !nCE2 & !A4));
+XXL_30 = ((!A1 & !A2 & A3 & A6 & A7 & !nCE1 & !nCE2 & A4)
+	# (A0 & !A2 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A4)
+	# (A0 & A1 & A2 & !A3 & A6 & !A7 & !nCE1 & !nCE2)
+	# (!A0 & A1 & !A3 & A5 & A7 & !nCE1 & !nCE2 & A4)
+	# (!A0 & !A3 & !A6 & !A7 & !nCE1 & !nCE2 & A4));
 
-XXL_31 = ((!A0 & A2 & !A5 & !A6 & !nCE1 & !nCE2 & A4)
-	# (!A0 & !A1 & A2 & !A3 & A5 & A7 & !nCE1 & !nCE2 & A4)
-	# (!A0 & A1 & !A2 & !A3 & !A5 & A7 & !nCE1 & !nCE2 & A4)
-	# (A0 & !A1 & A3 & A5 & A6 & A7 & !nCE1 & !nCE2)
-	# (A0 & !A1 & A2 & !A3 & !A7 & !nCE1 & !nCE2 & !A4));
+XXL_31 = ((A0 & !A2 & A5 & A6 & !nCE1 & !nCE2 & !A4)
+	# (A0 & A1 & !A2 & A3 & !A5 & !A7 & !nCE1 & !nCE2 & !A4)
+	# (!A0 & A1 & !A3 & !A5 & !A6 & !A7 & !nCE1 & !nCE2)
+	# (A0 & !A1 & A2 & A3 & A5 & !A7 & !nCE1 & !nCE2 & !A4)
+	# (!A0 & A1 & !A2 & A3 & A7 & !nCE1 & !nCE2 & A4));
 
-XXL_32 = ((!A0 & !A2 & !A3 & A5 & A6 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & A2 & !A3 & !A5 & !A7 & !nCE1 & !nCE2 & A4)
-	# (!A0 & A1 & A3 & A6 & !A7 & !nCE1 & !nCE2 & A4)
-	# (!A0 & A1 & A2 & !A3 & !A5 & !A7 & !nCE1 & !nCE2)
-	# (A0 & !A1 & !A2 & !A3 & !A6 & A7 & !nCE1 & !nCE2 & !A4));
+XXL_32 = ((A0 & A2 & A3 & !A5 & !A6 & !nCE1 & !nCE2 & A4)
+	# (A0 & !A2 & A3 & A5 & A7 & !nCE1 & !nCE2 & !A4)
+	# (A0 & !A1 & !A3 & !A6 & A7 & !nCE1 & !nCE2 & !A4)
+	# (A0 & !A1 & !A2 & A3 & A5 & A7 & !nCE1 & !nCE2)
+	# (A0 & A1 & !A3 & A5 & !A7 & !nCE1 & !nCE2 & !A4));
 
-XXL_33 = ((A0 & A1 & !A2 & A3 & A5 & A7 & !nCE1 & !nCE2 & A4)
-	# (A1 & !A2 & A3 & !A5 & A7 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & !A1 & A3 & !A5 & A7 & !nCE1 & !nCE2 & A4)
-	# (A0 & A1 & A2 & A3 & !A5 & A6 & A7 & !nCE1 & !nCE2)
+XXL_33 = ((!A0 & !A1 & A2 & !A3 & !A5 & !A7 & !nCE1 & !nCE2 & !A4)
+	# (!A1 & A2 & !A3 & A5 & !A7 & !nCE1 & !nCE2 & A4)
+	# (!A0 & A1 & A2 & A3 & A6 & !A7 & !nCE1 & !nCE2 & A4)
+	# (!A0 & !A1 & !A2 & !A3 & A5 & !A6 & !A7 & !nCE1 & !nCE2)
 	# XXL_27);
 
 XXL_34 = (XXL_28
@@ -339,192 +285,155 @@ XXL_34 = (XXL_28
 	# XXL_31
 	# XXL_32);
 
-XXL_35 = ((A1 & !A3 & !A6 & A7 & !nCE1 & !nCE2 & A2 & !A4)
-	# (!A1 & !A3 & A5 & A6 & !A7 & !nCE1 & !nCE2 & A2 & !A4)
-	# (!A0 & !A1 & !A3 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & A4)
-	# (!A1 & A3 & !A5 & !A6 & !nCE1 & !nCE2 & A2)
-	# (A0 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & !A2 & !A4));
+XXL_35 = ((!A1 & A3 & A6 & !A7 & !nCE1 & !nCE2 & !A2 & A4)
+	# (A1 & A3 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & !A2 & A4)
+	# (A1 & !A3 & A5 & A6 & !nCE1 & !nCE2 & !A2)
+	# (A1 & !A3 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A2)
+	# (!A0 & A5 & A6 & !A7 & !nCE1 & !nCE2 & A2 & A4));
 
-XXL_36 = ((!A1 & A3 & A5 & A6 & A7 & !nCE1 & !nCE2 & A2)
+XXL_36 = ((!A1 & !A3 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & !A2 & !A4)
+	# (!A0 & !A1 & A3 & !A6 & A7 & !nCE1 & !nCE2 & A2 & !A4)
+	# (!A0 & A1 & A3 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A4)
+	# (!A0 & A1 & A5 & !A7 & !nCE1 & !nCE2 & A2 & A4)
+	# (A0 & A1 & A3 & !A5 & A6 & A7 & !nCE1 & !nCE2 & A2));
+
+XXL_37 = ((!A0 & A1 & A3 & !A5 & A7 & !nCE1 & !nCE2 & !A2 & A4)
+	# (A0 & A1 & A3 & !A5 & A7 & !nCE1 & !nCE2 & !A2 & !A4)
+	# (!A0 & A3 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & !A2 & A4)
+	# (A0 & !A3 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & A2 & A4)
+	# (!A0 & !A1 & !A3 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A2));
+
+XXL_38 = ((!A0 & A1 & A3 & A5 & A6 & A7 & !nCE1 & !nCE2 & !A4)
+	# (A1 & A5 & !A6 & A7 & !nCE1 & !nCE2 & !A2 & !A4)
+	# (!A1 & !A3 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A2 & A4)
+	# (!A0 & A1 & A3 & !A6 & !A7 & !nCE1 & !nCE2 & !A2 & !A4)
+	# (A0 & !A1 & A5 & A7 & !nCE1 & !nCE2 & !A2 & !A4));
+
+XXL_39 = ((!A0 & !A1 & !A6 & !A7 & !nCE1 & !nCE2 & !A2 & A4)
+	# (A0 & A1 & !A3 & !A6 & !nCE1 & !nCE2 & !A2 & !A4)
+	# (!A0 & !A1 & A3 & A5 & !A7 & !nCE1 & !nCE2 & A4)
+	# (!A0 & !A1 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & A2)
+	# (!A0 & !A1 & A3 & A5 & A6 & !nCE1 & !nCE2 & A2));
+
+XXL_40 = ((!A0 & A1 & !A3 & A5 & A6 & !nCE1 & !nCE2 & A4)
+	# (A0 & A1 & A3 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & A2 & !A4)
+	# (A0 & !A1 & A3 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & A4)
 	# (A0 & !A1 & !A3 & A5 & !A6 & A7 & !nCE1 & !nCE2 & !A4)
-	# (A0 & !A1 & !A5 & A7 & !nCE1 & !nCE2 & !A2 & !A4)
-	# (!A0 & !A1 & !A3 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A2)
-	# (!A1 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A2 & A4));
+	# (!A1 & A3 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A2 & !A4));
 
-XXL_37 = ((A0 & !A1 & !A3 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & A2)
-	# (A0 & !A3 & A5 & A6 & !A7 & !nCE1 & !nCE2 & A2 & !A4)
-	# (A0 & A1 & A3 & A5 & !A6 & A7 & !nCE1 & !nCE2 & !A2)
-	# (!A0 & A3 & !A5 & A6 & A7 & !nCE1 & !nCE2 & !A2 & !A4)
-	# (!A0 & !A1 & A3 & A7 & !nCE1 & !nCE2 & A2 & A4));
+XXL_41 = ((A0 & !A1 & !A3 & A5 & A6 & !A7 & !nCE1 & !nCE2 & !A4)
+	# (!A1 & !A5 & A6 & A7 & !nCE1 & !nCE2 & A2 & A4)
+	# (A0 & !A1 & !A3 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & !A2)
+	# (!A0 & A1 & A3 & A5 & !nCE1 & !nCE2 & A2 & A4)
+	# (A0 & A1 & !A3 & A5 & A6 & A7 & !nCE1 & !nCE2));
 
-XXL_38 = ((A0 & A1 & A3 & A5 & A6 & !A7 & !nCE1 & !nCE2 & A4)
-	# (A0 & A1 & !A3 & A6 & !A7 & !nCE1 & !nCE2 & !A2 & A4)
-	# (A0 & !A1 & !A3 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & A4)
-	# (A0 & A1 & A5 & A6 & !A7 & !nCE1 & !nCE2 & !A2)
-	# (A1 & A3 & !A5 & A6 & A7 & !nCE1 & !nCE2 & A2 & !A4));
+XXL_42 = ((!A0 & !A1 & A5 & A6 & A7 & !nCE1 & !nCE2 & A2 & !A4)
+	# (A0 & A1 & A6 & !A7 & !nCE1 & !nCE2 & !A2 & !A4)
+	# (!A5 & A6 & !A7 & !nCE1 & !nCE2 & !A2 & A4)
+	# (!A0 & !A5 & A6 & A7 & !nCE1 & !nCE2 & !A2 & !A4)
+	# (A0 & A5 & A6 & A7 & !nCE1 & !nCE2 & !A2 & A4));
 
-XXL_39 = ((!A0 & A1 & !A5 & !A7 & !nCE1 & !nCE2 & A2 & A4)
-	# (A0 & !A1 & !A3 & A6 & A7 & !nCE1 & !nCE2 & A2 & A4)
-	# (A0 & A1 & !A3 & !A5 & A7 & !nCE1 & !nCE2 & !A4)
-	# (A0 & A1 & A6 & A7 & !nCE1 & !nCE2 & A2 & !A4)
-	# (!A0 & !A1 & A6 & !A7 & !nCE1 & !nCE2 & A2 & A4));
+XXL_43 = ((!A0 & A1 & !A3 & A5 & A7 & !nCE1 & !nCE2 & !A2)
+	# (!A3 & A5 & A6 & A7 & !nCE1 & !nCE2 & !A2 & A4)
+	# (!A3 & A5 & A6 & !A7 & !nCE1 & !nCE2 & !A2 & !A4)
+	# (!A0 & A1 & !A3 & !A5 & !A6 & !A7 & !nCE1 & !nCE2)
+	# XXL_35);
 
-XXL_40 = ((A0 & A1 & !A3 & !A5 & !A6 & !nCE1 & !nCE2 & !A2)
-	# (A0 & !A1 & A3 & !A5 & !A6 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & !A1 & !A3 & !A5 & A6 & A7 & !nCE1 & !nCE2 & !A2 & A4)
-	# (!A0 & A1 & !A3 & A5 & A6 & A7 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & A1 & A3 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A4));
-
-XXL_41 = ((A1 & !A3 & A5 & !A6 & A7 & !nCE1 & !nCE2 & !A2 & A4)
-	# (A1 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A2 & !A4)
-	# (!A0 & A1 & A3 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & A4)
-	# (!A0 & A1 & A3 & A5 & A6 & !A7 & !nCE1 & !nCE2 & A2)
-	# (!A0 & !A1 & A3 & !A5 & !A6 & !A7 & !nCE1 & !nCE2));
-
-XXL_42 = ((A0 & !A1 & !A3 & !A5 & !nCE1 & !nCE2 & !A2 & !A4)
-	# (A0 & A1 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A2 & A4)
-	# (!A0 & !A1 & !A6 & A7 & !nCE1 & !nCE2 & A2 & A4)
-	# (A5 & !A6 & A7 & !nCE1 & !nCE2 & A2 & !A4)
-	# (A0 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & A2 & A4));
-
-XXL_43 = ((!A0 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & A2 & !A4)
-	# (A0 & !A1 & A3 & !A5 & !A7 & !nCE1 & !nCE2 & A2)
-	# (A3 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & A2 & !A4)
-	# (A3 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & A2 & A4)
-	# (A0 & !A1 & A3 & A5 & A6 & A7 & !nCE1 & !nCE2));
-
-XXL_44 = (XXL_35
-	# XXL_36
+XXL_44 = (XXL_36
 	# XXL_37
 	# XXL_38
-	# XXL_39);
+	# XXL_39
+	# XXL_40);
 
-XXL_45 = ((!A0 & A1 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & A4)
-	# (!A0 & A1 & !A2 & A3 & A5 & !A6 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & A1 & A2 & A3 & !A5 & !A6 & !nCE1 & !nCE2)
-	# (!A0 & !A1 & A3 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & !A4)
-	# (A0 & A2 & !A3 & A5 & A6 & !A7 & !nCE1 & !nCE2));
-
-XXL_46 = ((A0 & !A1 & !A3 & A5 & A6 & !A7 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & A1 & A2 & !A6 & A7 & !nCE1 & !nCE2 & !A4)
-	# (A1 & !A2 & A3 & A5 & A6 & A7 & !nCE1 & !nCE2)
-	# (!A0 & A1 & !A2 & !A3 & !A6 & !A7 & !nCE1 & !nCE2 & A4)
-	# (A0 & !A1 & A3 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & A4));
-
-XXL_47 = ((!A1 & !A3 & A5 & !A6 & A7 & !nCE1 & !nCE2 & !A4)
-	# (A0 & !A1 & !A2 & A5 & !A6 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & A1 & !A2 & A3 & A5 & A6 & !nCE1 & !nCE2 & A4)
-	# (!A0 & A1 & A2 & A6 & !A7 & !nCE1 & !nCE2 & A4)
-	# (A1 & A2 & !A3 & !A6 & A7 & !nCE1 & !nCE2 & !A4));
-
-XXL_48 = ((A1 & !A2 & A3 & A6 & A7 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & !A1 & !A2 & !A3 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & !A4)
-	# (A0 & !A1 & A3 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A4)
-	# (!A0 & !A2 & !A3 & !A5 & !A6 & !nCE1 & !nCE2 & A4)
-	# (A0 & !A1 & A2 & !A3 & !A5 & !nCE1 & !nCE2 & A4));
-
-XXL_49 = ((!A0 & A1 & !A2 & !A3 & A5 & A6 & !A7 & !nCE1 & !nCE2)
-	# (!A0 & !A1 & !A2 & !A5 & A6 & A7 & !nCE1 & !nCE2 & A4)
-	# (!A1 & A2 & !A3 & A5 & A6 & !A7 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & !A1 & A2 & !A3 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A4)
-	# (A0 & A2 & A5 & A6 & !A7 & !nCE1 & !nCE2 & !A4));
-
-XXL_50 = ((A0 & !A1 & !A2 & !A3 & !A6 & A7 & !nCE1 & !nCE2)
-	# (!A0 & !A2 & A3 & A5 & A7 & !nCE1 & !nCE2 & !A4)
-	# (A0 & !A1 & A2 & A3 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A4)
-	# (A0 & A1 & A2 & A5 & !A7 & !nCE1 & !nCE2 & A4)
-	# (A0 & A1 & A2 & !A5 & A7 & !nCE1 & !nCE2 & !A4));
-
-XXL_51 = ((!A0 & A1 & A2 & !A3 & !A5 & A6 & !nCE1 & !nCE2 & A4)
-	# (!A0 & A1 & A2 & !A3 & A5 & !A6 & !nCE1 & !nCE2 & !A4)
-	# (A0 & !A1 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & A4)
-	# (!A0 & A2 & A3 & !A5 & A7 & !nCE1 & !nCE2 & !A4)
-	# (A0 & A1 & A2 & !A3 & A5 & A6 & !nCE1 & !nCE2 & A4));
-
-XXL_52 = ((A0 & A1 & A3 & !A5 & A7 & !nCE1 & !nCE2 & !A4)
-	# (!A0 & !A2 & A3 & A5 & !A6 & A7 & !nCE1 & !nCE2)
-	# (A0 & !A1 & A5 & !A6 & A7 & !nCE1 & !nCE2 & !A4)
-	# (A0 & !A1 & A3 & A5 & A6 & A7 & !nCE1 & !nCE2 & A4)
-	# (A0 & A1 & A2 & A3 & !A5 & A6 & A7 & !nCE1 & !nCE2));
-
-XXL_53 = (XXL_45
-	# XXL_46
-	# XXL_47
-	# XXL_48
-	# XXL_49);
-
-XXL_54 = ((!A1 & !A2 & !A4 & !A5 & A6 & A7 & !nCE1 & !nCE2 & A0)
-	# (A1 & !A3 & A4 & A5 & A6 & !A7 & !nCE1 & !nCE2)
-	# (A1 & A2 & A3 & A5 & !A6 & A7 & !nCE1 & !nCE2 & !A0)
-	# (A2 & !A3 & !A4 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A0)
-	# (!A1 & !A3 & !A4 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A0));
-
-XXL_55 = ((!A1 & !A2 & A3 & !A4 & A5 & !A7 & !nCE1 & !nCE2 & A0)
-	# (A1 & A2 & !A3 & A4 & !A5 & !A7 & !nCE1 & !nCE2 & A0)
-	# (!A1 & A2 & A3 & A4 & !A6 & !A7 & !nCE1 & !nCE2)
-	# (A1 & A2 & A3 & A4 & A6 & !A7 & !nCE1 & !nCE2 & !A0)
-	# (A1 & A3 & !A4 & A5 & !A6 & A7 & !nCE1 & !nCE2 & !A0));
-
-XXL_56 = ((A1 & A2 & A3 & !A5 & !A6 & !A7 & !nCE1 & !nCE2)
-	# (!A1 & A3 & A4 & !A5 & !A6 & !nCE1 & !nCE2 & A0)
-	# (!A1 & A2 & !A4 & A6 & !A7 & !nCE1 & !nCE2 & A0)
-	# (!A1 & A2 & A4 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & A0)
-	# (!A1 & A2 & A3 & !A4 & A5 & !A6 & A7 & !nCE1 & !nCE2));
-
-XXL_57 = ((!A1 & A2 & A3 & !A4 & !A5 & A6 & A7 & !nCE1 & !nCE2)
-	# (!A2 & A3 & !A4 & !A6 & A7 & !nCE1 & !nCE2 & A0)
-	# (A1 & A2 & !A3 & !A5 & !A6 & A7 & !nCE1 & !nCE2)
-	# (A1 & A2 & A3 & !A4 & !A5 & !A6 & !nCE1 & !nCE2 & A0)
-	# (A3 & A4 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & !A0));
-
-XXL_58 = ((A1 & A3 & A4 & !A5 & !A6 & !A7 & !nCE1 & !nCE2)
-	# (A1 & !A2 & !A3 & !A4 & A5 & A6 & A7 & !nCE1 & !nCE2 & !A0)
-	# (!A1 & !A2 & !A3 & !A4 & !A6 & A7 & !nCE1 & !nCE2 & !A0)
-	# (!A1 & !A2 & A4 & A5 & A6 & A7 & !nCE1 & !nCE2 & A0)
-	# (A1 & A2 & !A3 & !A4 & A5 & A6 & A7 & !nCE1 & !nCE2 & A0));
-
-XXL_59 = ((A1 & !A2 & !A3 & A4 & A5 & !A6 & !nCE1 & !nCE2 & !A0)
-	# (!A2 & !A3 & A4 & A5 & A6 & !A7 & !nCE1 & !nCE2 & !A0)
-	# (!A2 & !A3 & !A4 & !A5 & A6 & A7 & !nCE1 & !nCE2 & A0)
-	# (!A1 & !A2 & A3 & !A4 & A5 & A6 & A7 & !nCE1 & !nCE2 & !A0)
-	# (A1 & A2 & !A3 & !A4 & !A5 & !A7 & !nCE1 & !nCE2 & !A0));
-
-XXL_60 = ((!A1 & !A3 & A4 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A0)
-	# (A1 & !A2 & A4 & A5 & A6 & !A7 & !nCE1 & !nCE2)
-	# (A1 & A3 & !A4 & !A5 & A6 & A7 & !nCE1 & !nCE2 & !A0)
-	# (!A1 & A2 & A3 & A4 & A5 & A6 & A7 & !nCE1 & !nCE2 & !A0)
-	# (!A1 & A3 & A4 & A5 & !A6 & !A7 & !nCE1 & !nCE2));
-
-XXL_61 = ((A1 & A3 & !A4 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A0)
-	# (!A1 & A3 & A4 & !A5 & A6 & !A7 & !nCE1 & !nCE2)
-	# (A1 & A2 & A3 & A4 & !A5 & A6 & A7 & !nCE1 & !nCE2 & A0)
-	# (A2 & A3 & A4 & !A6 & !A7 & !nCE1 & !nCE2 & A0)
-	# (!A1 & A2 & !A3 & !A4 & A5 & A6 & !A7 & !nCE1 & !nCE2));
-
-XXL_62 = (XXL_54
-	# XXL_55
-	# XXL_56
-	# XXL_57
-	# XXL_58);
-
-D1.OE = (XXL_50
-	# XXL_51
-	# XXL_52
-	# XXL_53);
+D1.OE = ((A0 & !A1 & A5 & A6 & A7 & !nCE1 & !nCE2 & !A4)
+	# (A0 & !A1 & A2 & !A3 & !A5 & A6 & !nCE1 & !nCE2 & A4)
+	# (A0 & !A1 & !A2 & !A3 & A5 & A6 & !nCE1 & !nCE2)
+	# (A0 & !A1 & !A2 & !A6 & A7 & !nCE1 & !nCE2 & !A4)
+	# (!A0 & !A2 & A3 & !A5 & !A6 & A7 & !nCE1 & !nCE2)
+	# (!A1 & !A3 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & A4)
+	# (A0 & A1 & !A3 & A5 & A6 & !A7 & !nCE1 & !nCE2 & A4)
+	# (!A0 & A1 & A3 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & A4)
+	# (A0 & !A1 & !A2 & A6 & !A7 & !nCE1 & !nCE2 & A4)
+	# (A0 & !A1 & A2 & A3 & A6 & A7 & !nCE1 & !nCE2 & !A4)
+	# (!A0 & A1 & !A3 & !A5 & A6 & A7 & !nCE1 & !nCE2 & !A4)
+	# (!A0 & A1 & A2 & !A5 & A6 & !nCE1 & !nCE2 & A4)
+	# (A1 & A3 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A4)
+	# (!A1 & !A2 & A3 & A6 & !A7 & !nCE1 & !nCE2 & A4)
+	# (!A1 & A2 & !A3 & !A5 & !A6 & !A7 & !nCE1 & !nCE2)
+	# (A0 & !A1 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & !A4)
+	# (A0 & A1 & A2 & A3 & A5 & !A6 & A7 & !nCE1 & !nCE2 & A4)
+	# (!A0 & A1 & !A3 & A5 & !A6 & A7 & !nCE1 & !nCE2 & !A4)
+	# (A0 & !A1 & A2 & A3 & !A5 & !A6 & A7 & !nCE1 & !nCE2)
+	# (!A0 & A1 & !A2 & A3 & A5 & !nCE1 & !nCE2 & !A4)
+	# (A0 & A2 & A3 & A5 & A6 & !nCE1 & !nCE2 & !A4)
+	# (A0 & A1 & A2 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A4)
+	# (A1 & !A2 & A3 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & A4)
+	# (A0 & A1 & !A2 & A3 & A5 & A6 & A7 & !nCE1 & !nCE2 & A4)
+	# (!A0 & A1 & A2 & A3 & A6 & !A7 & !nCE1 & !nCE2)
+	# (!A0 & !A2 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & A4)
+	# (A0 & A2 & !A3 & !A5 & !A7 & !nCE1 & !nCE2 & A4)
+	# (A0 & !A1 & !A2 & A3 & A5 & !A6 & !nCE1 & !nCE2 & !A4)
+	# (!A0 & !A1 & !A2 & A5 & !A7 & !nCE1 & !nCE2 & A4)
+	# (!A0 & !A1 & !A2 & !A5 & A7 & !nCE1 & !nCE2 & !A4)
+	# (!A0 & A1 & !A2 & !A3 & A5 & A6 & A7 & !nCE1 & !nCE2 & A4)
+	# (A0 & !A2 & !A3 & A5 & !A7 & !nCE1 & !nCE2 & A4)
+	# (!A0 & A1 & A5 & A6 & !A7 & !nCE1 & !nCE2 & !A4)
+	# (A0 & !A1 & !A2 & A3 & !A5 & A6 & !nCE1 & !nCE2 & A4)
+	# (!A0 & !A1 & !A2 & A3 & !A5 & !A6 & !nCE1 & !nCE2 & !A4)
+	# (!A0 & A1 & !A3 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A4)
+	# (A0 & A2 & !A3 & !A5 & A6 & !A7 & !nCE1 & !nCE2)
+	# (!A0 & A1 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A4)
+	# (!A0 & !A1 & !A3 & A5 & !A7 & !nCE1 & !nCE2 & A4)
+	# (!A0 & !A1 & !A2 & !A3 & A5 & !A6 & !A7 & !nCE1 & !nCE2));
 
 D0.OE = (XXL_33
 	# XXL_34);
 
-D2.OE = (XXL_40
-	# XXL_41
+D2.OE = (XXL_41
 	# XXL_42
 	# XXL_43
 	# XXL_44);
 
-D3.OE = (XXL_59
-	# XXL_60
-	# XXL_61
-	# XXL_62);
+D3.OE = ((!A1 & A3 & !A4 & !A5 & !A6 & A7 & !nCE1 & !nCE2)
+	# (!A1 & !A2 & !A3 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A0)
+	# (!A2 & A3 & A4 & A5 & A6 & A7 & !nCE1 & !nCE2 & A0)
+	# (A1 & A2 & !A3 & A4 & !A5 & A7 & !nCE1 & !nCE2 & !A0)
+	# (A1 & !A2 & !A3 & A4 & A5 & !A6 & !A7 & !nCE1 & !nCE2)
+	# (A1 & A3 & A4 & A5 & !A6 & A7 & !nCE1 & !nCE2 & !A0)
+	# (!A1 & !A2 & A3 & !A4 & A5 & A7 & !nCE1 & !nCE2 & !A0)
+	# (!A1 & !A3 & A4 & !A5 & A6 & !A7 & !nCE1 & !nCE2 & A0)
+	# (!A1 & !A2 & !A3 & !A4 & !A6 & A7 & !nCE1 & !nCE2 & A0)
+	# (A1 & !A2 & !A3 & !A4 & A5 & A7 & !nCE1 & !nCE2)
+	# (!A1 & !A2 & !A3 & A5 & A6 & A7 & !nCE1 & !nCE2)
+	# (A1 & !A3 & !A4 & A5 & A6 & !nCE1 & !nCE2 & !A0)
+	# (A1 & !A3 & A4 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A0)
+	# (A1 & !A2 & A4 & !A6 & A7 & !nCE1 & !nCE2 & !A0)
+	# (A1 & !A2 & !A3 & A4 & !A5 & A6 & !A7 & !nCE1 & !nCE2)
+	# (A1 & !A2 & !A4 & A5 & A6 & !A7 & !nCE1 & !nCE2 & !A0)
+	# (A2 & !A3 & A4 & A6 & !A7 & !nCE1 & !nCE2 & !A0)
+	# (!A1 & !A2 & A3 & A5 & A6 & !A7 & !nCE1 & !nCE2)
+	# (!A1 & !A2 & !A3 & A4 & A5 & A6 & !nCE1 & !nCE2 & !A0)
+	# (!A3 & !A4 & A5 & A6 & !A7 & !nCE1 & !nCE2 & A0)
+	# (!A1 & !A3 & !A4 & A5 & A6 & A7 & !nCE1 & !nCE2)
+	# (!A1 & A2 & A3 & A4 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & A0)
+	# (A1 & A2 & A3 & A4 & A6 & !A7 & !nCE1 & !nCE2 & A0)
+	# (A1 & A2 & !A4 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A0)
+	# (!A1 & !A2 & A3 & A4 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A0)
+	# (!A1 & A2 & A3 & !A4 & !A5 & A6 & !nCE1 & !nCE2 & A0)
+	# (A2 & A3 & !A4 & !A5 & !A6 & A7 & !nCE1 & !nCE2 & A0)
+	# (A2 & A3 & A4 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A0)
+	# (A1 & A2 & !A3 & A4 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & A0)
+	# (!A1 & !A2 & A3 & A4 & A5 & A7 & !nCE1 & !nCE2 & A0)
+	# (!A1 & A2 & !A4 & !A5 & !A6 & A7 & !nCE1 & !nCE2)
+	# (A1 & A3 & !A4 & A5 & A6 & A7 & !nCE1 & !nCE2 & A0)
+	# (!A1 & !A3 & A4 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & A0)
+	# (A1 & !A2 & !A3 & !A4 & !A5 & !A6 & !A7 & !nCE1 & !nCE2 & A0)
+	# (A1 & !A3 & !A4 & !A5 & A6 & A7 & !nCE1 & !nCE2)
+	# (!A1 & !A3 & A4 & A5 & !A6 & A7 & !nCE1 & !nCE2 & !A0)
+	# (A1 & !A3 & !A4 & A5 & !A6 & A7 & !nCE1 & !nCE2)
+	# (!A1 & !A2 & !A3 & !A4 & A5 & !A6 & !A7 & !nCE1 & !nCE2 & !A0)
+	# (!A2 & !A3 & !A4 & A6 & A7 & !nCE1 & !nCE2 & !A0)
+	# (A1 & !A2 & A3 & A4 & !A5 & !A6 & A7 & !nCE1 & !nCE2));
 
 
 TQFP44 Pin/Node Placement:
@@ -547,46 +456,28 @@ Pin 32 = TDO; /* MC 56 */
 Pin 33 = A7; /* MC 57 */ 
 Pin 42 = A6; /* MC 16 */ 
 Pin 44 = A5; /* MC 11 */ 
-PINNODE 601 = XXL_43; /* MC 1 Feedback */
-PINNODE 602 = XXL_40; /* MC 2 Feedback */
-PINNODE 603 = XXL_39; /* MC 3 Feedback */
-PINNODE 604 = XXL_41; /* MC 4 Feedback */
-PINNODE 605 = XXL_38; /* MC 5 Feedback */
-PINNODE 606 = XXL_36; /* MC 6 Feedback */
-PINNODE 607 = XXL_37; /* MC 7 Feedback */
-PINNODE 608 = XXL_35; /* MC 8 Feedback */
-PINNODE 609 = XXL_32; /* MC 9 Feedback */
-PINNODE 610 = XXL_30; /* MC 10 Feedback */
-PINNODE 611 = XXL_31; /* MC 11 Feedback */
-PINNODE 612 = XXL_29; /* MC 12 Feedback */
-PINNODE 613 = XXL_28; /* MC 13 Feedback */
-PINNODE 614 = XXL_42; /* MC 14 Feedback */
-PINNODE 615 = XXL_33; /* MC 15 Feedback */
-PINNODE 616 = XXL_27; /* MC 16 Feedback */
-PINNODE 617 = D2.OE; /* MC 17 Feedback */
-PINNODE 618 = XXL_57; /* MC 18 Feedback */
-PINNODE 619 = XXL_60; /* MC 19 Feedback */
-PINNODE 620 = XXL_58; /* MC 20 Feedback */
-PINNODE 621 = XXL_55; /* MC 21 Feedback */
-PINNODE 622 = XXL_56; /* MC 22 Feedback */
-PINNODE 623 = XXL_52; /* MC 23 Feedback */
-PINNODE 624 = XXL_59; /* MC 24 Feedback */
-PINNODE 625 = XXL_54; /* MC 25 Feedback */
-PINNODE 626 = XXL_51; /* MC 26 Feedback */
-PINNODE 627 = XXL_50; /* MC 27 Feedback */
-PINNODE 628 = XXL_49; /* MC 28 Feedback */
-PINNODE 629 = XXL_47; /* MC 29 Feedback */
-PINNODE 630 = XXL_48; /* MC 30 Feedback */
-PINNODE 631 = XXL_46; /* MC 31 Feedback */
-PINNODE 632 = XXL_45; /* MC 32 Feedback */
+PINNODE 608 = D1.OE; /* MC 8 Feedback */
+PINNODE 609 = XXL_31; /* MC 9 Feedback */
+PINNODE 610 = XXL_29; /* MC 10 Feedback */
+PINNODE 611 = XXL_30; /* MC 11 Feedback */
+PINNODE 612 = XXL_28; /* MC 12 Feedback */
+PINNODE 613 = XXL_27; /* MC 13 Feedback */
+PINNODE 614 = XXL_32; /* MC 14 Feedback */
+PINNODE 615 = XXL_43; /* MC 15 Feedback */
+PINNODE 616 = XXL_33; /* MC 16 Feedback */
+PINNODE 617 = XXL_41; /* MC 17 Feedback */
+PINNODE 618 = XXL_38; /* MC 18 Feedback */
+PINNODE 619 = XXL_42; /* MC 19 Feedback */
+PINNODE 620 = XXL_39; /* MC 20 Feedback */
+PINNODE 621 = XXL_36; /* MC 21 Feedback */
+PINNODE 622 = XXL_37; /* MC 22 Feedback */
+PINNODE 623 = XXL_35; /* MC 23 Feedback */
+PINNODE 624 = XXL_40; /* MC 24 Feedback */
+PINNODE 632 = D3.OE; /* MC 32 Feedback */
 PINNODE 644 = D0.OE; /* MC 44 Feedback */
-PINNODE 645 = XXL_44; /* MC 45 Feedback */
-PINNODE 647 = XXL_34; /* MC 47 Feedback */
-PINNODE 648 = XXL_61; /* MC 48 Feedback */
-PINNODE 659 = D3.OE; /* MC 59 Feedback */
-PINNODE 660 = D1.OE; /* MC 60 Feedback */
-PINNODE 661 = XXL_62; /* MC 61 Feedback */
-PINNODE 663 = XXL_53; /* MC 63 Feedback */
+PINNODE 645 = D2.OE; /* MC 45 Feedback */
+PINNODE 647 = XXL_44; /* MC 47 Feedback */
+PINNODE 648 = XXL_34; /* MC 48 Feedback */
 
 ** Resource Usage **
 
@@ -614,38 +505,38 @@ SO Pin Options Field = Summary of Allocations.
 
 
 MCell Pin# Oe   PinDrive  DCERP  FBDrive  DCERP  Foldback  CascadeOut     TotPT SO
-MC1   6         --               XXL_43   C----  NA        --             5     f- 
-MC2   0         --               XXL_40   C----  NA        --             5     f- 
-MC3   5    --   A3        INPUT  XXL_39   C----  NA        --             5     f- 
-MC4   3         --               XXL_41   C----  NA        --             5     f- 
-MC5   2    --   A4        INPUT  XXL_38   C----  NA        --             5     f- 
-MC6   0         --               XXL_36   C----  NA        --             5     f- 
-MC7   0         --               XXL_37   C----  NA        --             5     f- 
-MC8   1    --   TDI       INPUT  XXL_35   C----  NA        --             5     f- 
-MC9   0         --               XXL_32   C----  NA        --             5     f- 
-MC10  0         --               XXL_30   C----  NA        --             5     f- 
-MC11  44   --   A5        INPUT  XXL_31   C----  NA        --             5     f- 
-MC12  0         --               XXL_29   C----  NA        --             5     f- 
-MC13  0         --               XXL_28   C----  NA        --             5     f- 
-MC14  43        --               XXL_42   C----  NA        --             5     f- 
-MC15  0         --               XXL_33   C----  NA        --             5     f- 
-MC16  42   --   A6        INPUT  XXL_27   C----  NA        --             5     f- 
-MC17  15        --               D2.OE    C----  NA        --             5     f- 
-MC18  0         --               XXL_57   C----  NA        --             5     f- 
-MC19  14        --               XXL_60   C----  NA        --             5     f- 
-MC20  13        --               XXL_58   C----  NA        --             5     f- 
-MC21  12   --   A2        INPUT  XXL_55   C----  NA        --             5     f- 
-MC22  0         --               XXL_56   C----  NA        --             5     f- 
-MC23  0         --               XXL_52   C----  NA        --             5     f- 
-MC24  11        --               XXL_59   C----  NA        --             5     f- 
-MC25  10   --   A1        INPUT  XXL_54   C----  NA        --             5     f- 
-MC26  0         --               XXL_51   C----  NA        --             5     f- 
-MC27  0         --               XXL_50   C----  NA        --             5     f- 
-MC28  0         --               XXL_49   C----  NA        --             5     f- 
-MC29  0         --               XXL_47   C----  NA        --             5     f- 
-MC30  8    --   A0        INPUT  XXL_48   C----  NA        --             5     f- 
-MC31  0         --               XXL_46   C----  NA        --             5     f- 
-MC32  7    --   TMS       INPUT  XXL_45   C----  NA        --             5     f- 
+MC1   6         --               --              NA        -> D1.OE       5     f- 
+MC2   0         --               --              NA        -> D1.OE       5     f- 
+MC3   5    --   A3        INPUT  --              NA        -> D1.OE       5     f- 
+MC4   3         --               --              NA        -> D1.OE       5     f- 
+MC5   2    --   A4        INPUT  --              NA        -> D1.OE       5     f- 
+MC6   0         --               --              NA        -> D1.OE       5     f- 
+MC7   0         --               --              NA        -> D1.OE       5     f- 
+MC8   1    --   TDI       INPUT  D1.OE    C----  NA        --             5     f- 
+MC9   0         --               XXL_31   C----  NA        --             5     f- 
+MC10  0         --               XXL_29   C----  NA        --             5     f- 
+MC11  44   --   A5        INPUT  XXL_30   C----  NA        --             5     f- 
+MC12  0         --               XXL_28   C----  NA        --             5     f- 
+MC13  0         --               XXL_27   C----  NA        --             5     f- 
+MC14  43        --               XXL_32   C----  NA        --             5     f- 
+MC15  0         --               XXL_43   C----  NA        --             5     f- 
+MC16  42   --   A6        INPUT  XXL_33   C----  NA        --             5     f- 
+MC17  15        --               XXL_41   C----  NA        --             5     f- 
+MC18  0         --               XXL_38   C----  NA        --             5     f- 
+MC19  14        --               XXL_42   C----  NA        --             5     f- 
+MC20  13        --               XXL_39   C----  NA        --             5     f- 
+MC21  12   --   A2        INPUT  XXL_36   C----  NA        --             5     f- 
+MC22  0         --               XXL_37   C----  NA        --             5     f- 
+MC23  0         --               XXL_35   C----  NA        --             5     f- 
+MC24  11        --               XXL_40   C----  NA        --             5     f- 
+MC25  10   --   A1        INPUT  --              NA        -> D3.OE       5     f- 
+MC26  0         --               --              NA        -> D3.OE       5     f- 
+MC27  0         --               --              NA        -> D3.OE       5     f- 
+MC28  0         --               --              NA        -> D3.OE       5     f- 
+MC29  0         --               --              NA        -> D3.OE       5     f- 
+MC30  8    --   A0        INPUT  --              NA        -> D3.OE       5     f- 
+MC31  0         --               --              NA        -> D3.OE       5     f- 
+MC32  7    --   TMS       INPUT  D3.OE    C----  NA        --             5     f- 
 MC33  18        --               --              --        --             0     f- 
 MC34  0         --               --              --        --             0     f- 
 MC35  19        --               --              --        --             0     f- 
@@ -658,10 +549,10 @@ MC41  23   PT   D2        C----  --              --        --             1     
 MC42  0         --               --              --        --             0     f- 
 MC43  0         --               --              --        --             0     f- 
 MC44  0         --               D0.OE    C----  --        --             2     f- 
-MC45  0         --               XXL_44   C----  NA        --             5     f- 
+MC45  0         --               D2.OE    C----  --        --             4     f- 
 MC46  25   PT   D1        C----  --              --        --             1     f- 
-MC47  0         --               XXL_34   C----  NA        --             5     f- 
-MC48  26   --   TCK       INPUT  XXL_61   C----  NA        --             5     f- 
+MC47  0         --               XXL_44   C----  NA        --             5     f- 
+MC48  26   --   TCK       INPUT  XXL_34   C----  NA        --             5     f- 
 MC49  27   PT   D0        C----  --              --        --             1     f- 
 MC50  0         --               --              --        --             0     f- 
 MC51  28        --               --              --        --             0     f- 
@@ -672,11 +563,11 @@ MC55  0         --               --              --        --             0     
 MC56  32   --   TDO       C----  --              --        --             0     f- 
 MC57  33   --   A7        INPUT  --              --        --             0     f- 
 MC58  0         --               --              --        --             0     f- 
-MC59  0         --               D3.OE    C----  --        --             4     f- 
-MC60  0         --               D1.OE    C----  --        --             4     f- 
-MC61  0         --               XXL_62   C----  NA        --             5     f- 
+MC59  0         --               --              --        --             0     f- 
+MC60  0         --               --              --        --             0     f- 
+MC61  0         --               --              --        --             0     f- 
 MC62  34        --               --              --        --             0     f- 
-MC63  0         --               XXL_53   C----  NA        --             5     f- 
+MC63  0         --               --              --        --             0     f- 
 MC64  35        --               --              --        --             0     f- 
 MC0   40        --               --              --        --             0     f- 
 MC0   39        --               --              --        --             0     f- 
@@ -684,21 +575,21 @@ MC0   38        --               --              --        --             0     
 MC0   37        --               --              --        --             0     f- 
 
 Logic Array Block			Macro Cells	I/O Pins	Foldbacks	TotalPT	FanIN		Cascades
-A: MC1	- MC16		16/16(100%)	5/16(31%)	0/16(0%)	80/80(100%)	11/40(27%)	0
-B: MC17	- MC32		16/16(100%)	4/16(25%)	0/16(0%)	80/80(100%)	15/40(37%)	0
-C: MC33	- MC48		7/16(43%)	4/16(25%)	0/16(0%)	20/80(25%)	25/40(62%)	0
-D: MC49	- MC64		6/16(37%)	5/16(31%)	0/16(0%)	19/80(23%)	19/40(47%)	0
+A: MC1	- MC16		9/16(56%)	5/16(31%)	0/16(0%)	80/80(100%)	12/40(30%)	7
+B: MC17	- MC32		9/16(56%)	4/16(25%)	0/16(0%)	80/80(100%)	10/40(25%)	7
+C: MC33	- MC48		7/16(43%)	4/16(25%)	0/16(0%)	19/80(23%)	19/40(47%)	0
+D: MC49	- MC64		2/16(12%)	5/16(31%)	0/16(0%)	1/80(1%)	1/40(2%)	0
 
 Total dedicated input used:	0/4 	(0%)
 Total I/O pins used		18/32 	(56%)
-Total Macro cells used 		45/64 	(70%)
+Total Macro cells used 		41/64 	(64%)
 Total Flip-Flop used 		0/64 	(0%)
 Total Foldback logic used 	0/64 	(0%)
-Total Nodes+FB/MCells 		45/64 	(70%)
-Total cascade used 		0
+Total Nodes+FB/MCells 		27/64 	(42%)
+Total cascade used 		14
 Total input pins 			13
 Total output pins 		5
-Total Pts 				199
+Total Pts 				180
 Creating pla file 23A10A2_1504.tt3 with 0 inputs 0 outputs, 0 pins 0 nodes and 0 pterms...
 
 ----------------  End fitter, Design FITS
